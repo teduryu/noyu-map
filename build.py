@@ -100,7 +100,7 @@ def main():
     spots.sort(key=lambda s: (PREFS.index(s["pref"]), s["id"]))
     out = ROOT / "site" / "data.js"
     out.parent.mkdir(exist_ok=True)
-    out.write_text("window.NOYU = " + json.dumps(spots, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    out.write_text("window.NOYU = " + json.dumps(spots, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8", newline="\r\n")
 
     pins = sum("lat" in s for s in spots)
     print(f"{out}: {len(spots)}件 (ピン {pins}件, 一覧のみ {len(spots) - pins}件)")

@@ -1,0 +1,4 @@
+*.csv text eol=crlf
+site/data.js text eol=crlf
+*.md text eol=lf
+*.py text eol=lf
