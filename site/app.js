@@ -4,7 +4,7 @@ const $ = (id) => document.getElementById(id);
 const CLOSED = "閉鎖・消滅";
 const phone = matchMedia("(max-width: 720px)");
 const wide = matchMedia("(min-width: 1101px)");
-const dark = matchMedia("(prefers-color-scheme: dark)");
+const dark = { matches: true, addEventListener() {} };
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const EXTERNAL = { target: "_blank", rel: "noopener noreferrer" };
 

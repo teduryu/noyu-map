@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
   --bg: #ffffff;
   --bg-2: #f3f6f5;
   --bg-3: #e8edeb;
@@ -22,7 +22,7 @@
   --ease: cubic-bezier(.22, .9, .3, 1);
   --side: 384px;
 }
-@media (prefers-color-scheme: dark) {
+@media all {
   :root {
     --bg: #151c1d;
     --bg-2: #1f2829;
