@@ -5996,7 +5996,7 @@ window.NOYU = [
   "season": "冬季凍結・低温で入浴困難",
   "checked": "2026-12-26",
   "searched": "関連する記事あり",
-  "caution": "冷たい。浅間山の噴火警戒レベルを確認する。冷泉(約12.6℃)・登山道外立入禁止・浅間山噴火警戒レベル注意",
+  "caution": "冷泉(約12.6℃)。浅間山の噴火警戒レベルを確認する。登山道・遊歩道外への立入禁止",
   "note": "Wikipedia 濁川(血の滝/赤滝)の座標",
   "links": [
    {
@@ -7409,19 +7409,19 @@ window.NOYU = [
   "name": "杖立温泉 元湯",
   "city": "小国町",
   "kind": "準野湯",
-  "precision": "目安",
+  "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
   "article": "",
   "articleUrl": "https://tsuetate-onsen.com/Facilities/937",
   "status": "休業中との情報",
-  "statusNote": "観光協会掲載ありだがYnosis等で休業表記あり、訪問前要確認",
-  "statusUrl": "https://www.ynosis.jp/facilities/3602",
+  "statusNote": "杖立温泉観光協会ページ掲載あり、休業中との情報があるため訪問前要確認",
+  "statusUrl": "https://tsuetate-onsen.com/Facilities/937",
   "season": "通年",
   "checked": "2026-12-26",
   "searched": "関連する記事あり",
   "caution": "遊歩道に面し丸見え・混浴",
-  "note": "Wikipedia「杖立温泉」の代表座標",
+  "note": "休業中との情報あり、営業再開・位置再確認までピン非表示",
   "links": [
    {
     "url": "https://tsuetate-onsen.com/Facilities/937",
@@ -7435,10 +7435,7 @@ window.NOYU = [
     "title": "杖立温泉元湯",
     "tag": ""
    }
-  ],
-  "lat": 33.18256,
-  "lon": 131.03425,
-  "coordSource": "https://ja.wikipedia.org/wiki/%E6%9D%96%E7%AB%8B%E6%B8%A9%E6%B3%89"
+  ]
  },
  {
   "id": 180,
@@ -7793,7 +7790,7 @@ window.NOYU = [
   "article": "2017年5月",
   "articleUrl": "https://www.tabirai.net/sightseeing/column/0006581.aspx",
   "status": "",
-  "statusNote": "無人混浴共同浴場・200円(10:00〜22:00)",
+  "statusNote": "金鱗湖畔の茅葺き半露天無人湯・200円(10:00〜22:00)",
   "statusUrl": "https://www.tabirai.net/sightseeing/column/0006581.aspx",
   "season": "通年",
   "checked": "2026-12-26",
@@ -9021,49 +9018,6 @@ window.NOYU = [
   "lat": 29.225545,
   "lon": 129.330865,
   "coordSource": "https://yuru-to.net/detail.php?oid=12406"
- },
- {
-  "id": 69,
-  "pref": "鹿児島県",
-  "name": "平島 あかひげ温泉",
-  "city": "十島村",
-  "kind": "準野湯",
-  "precision": "地点",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
-  "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "2026-12-26",
-  "searched": "関連する記事あり",
-  "caution": "営業は火・木・土の夕方。料金200円を料金箱へ",
-  "note": "コミュニティーセンター内の加温した無人の共同浴場",
-  "links": [
-   {
-    "url": "https://onsenshouyou.net/archives/41026",
-    "site": "温泉逍遥",
-    "title": "鹿児島県・宮崎県の目次",
-    "tag": "出典"
-   },
-   {
-    "url": "https://onsenshouyou.net/archives/41240",
-    "site": "温泉逍遥",
-    "title": "トカラ列島　平島　あかひげ温泉",
-    "tag": "出典"
-   },
-   {
-    "url": "https://yuru-to.net/detail.php?oid=1272",
-    "site": "ゆる～と",
-    "title": "平島出張所 あかひげ温泉",
-    "tag": ""
-   }
-  ],
-  "lat": 29.686804,
-  "lon": 129.529755,
-  "coordSource": "https://yuru-to.net/detail.php?oid=1272"
  },
  {
   "id": 70,
