@@ -115,7 +115,7 @@ let base = null;
 
 function createMap() {
   const created = L.map("map", {
-    zoomControl: false, minZoom: 4, maxZoom: 18, zoomAnimation: !calm.matches, fadeAnimation: !calm.matches,
+    zoomControl: false, zoomSnap: 0.5, minZoom: 4, maxZoom: 18, zoomAnimation: !calm.matches, fadeAnimation: !calm.matches,
     maxBounds: [[15, 108], [54, 168]], maxBoundsViscosity: 0.6,
   });
   created.attributionControl.setPrefix(false);
@@ -138,39 +138,47 @@ function loadImage(url) {
   });
 }
 
-// 標準の地図: 淡色地図に陰影起伏図を重ね、海と陸の色をサイトに合わせて塗り直す
+// 標準の地図: 淡色地図に陰影起伏図を重ね、色をサイトに合わせて塗り直す
+const PAINT = {
+  day: { land: [248, 247, 241], water: [190, 221, 225], text: [58, 74, 74], road: [246, 205, 134], dark: [128, 150, 140], light: [255, 255, 253] },
+  night: { land: [33, 43, 44], water: [17, 41, 49], text: [178, 194, 191], road: [122, 104, 70], dark: [10, 18, 20], light: [74, 92, 90] },
+};
+const FLAT = 216; // 陰影起伏図の平地は230。少し下げて、平地がわずかに明るくなるようにする
+const within = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+
 function paint(canvas, pale, shade, night) {
   const size = 256;
   const g = canvas.getContext("2d", { willReadFrequently: true });
   let relief = null;
   if (shade) {
-    g.drawImage(shade, 0, 0, size, size);
+    // 細かすぎる凹凸をならす
+    const small = document.createElement("canvas");
+    small.width = small.height = 112;
+    small.getContext("2d").drawImage(shade, 0, 0, 112, 112);
+    g.drawImage(small, 0, 0, size, size);
     relief = g.getImageData(0, 0, size, size).data;
-    g.clearRect(0, 0, size, size);
   }
   g.fillStyle = "#fff";
   g.fillRect(0, 0, size, size);
   g.drawImage(pale, 0, 0, size, size);
   const image = g.getImageData(0, 0, size, size);
   const p = image.data;
-  const land = night ? [30, 40, 41] : [250, 249, 244];
-  const water = night ? [16, 39, 46] : [195, 223, 226];
-  const text = night ? [178, 194, 191] : [58, 74, 74];
+  const { land, water, text, road, dark: low, light: high } = PAINT[night ? "night" : "day"];
   for (let i = 0; i < p.length; i += 4) {
-    const r = p[i], b = p[i + 2];
-    const light = Math.min(r, p[i + 1], b) * 0.5 + (r * 0.3 + p[i + 1] * 0.59 + b * 0.11) * 0.5;
-    const wet = Math.min(1, Math.max(0, (b - r - 6) / 46));
-    // 文字や線の濃さ。水色の面そのものは濃さに数えない
-    const ink = Math.min(1, Math.max(0, (255 - light) / 190 - wet * 0.19) * 1.12);
-    let k = 1;
-    if (relief && relief[i + 3]) {
-      const slope = (255 - relief[i]) / 255;
-      k = night ? 1.12 - slope * 0.75 : 1 - slope * 0.3;
-      k = 1 + (k - 1) * (1 - wet);
-    }
+    const r = p[i], gr = p[i + 1], b = p[i + 2];
+    const bright = (Math.min(r, gr, b) + r * 0.3 + gr * 0.59 + b * 0.11) / 2;
+    const wet = within((b - r - 6) / 46); // 水色の度合い
+    const warm = within((r - b - 20) / 90); // 道路と等高線の橙色の度合い
+    const ink = within(Math.max(0, (255 - bright) / 190 - wet * 0.19 - warm * 0.35) * 1.15); // 文字や線の濃さ
+    const slope = relief && relief[i + 3] > 250 ? (relief[i] - FLAT) / 255 : 0;
+    const shadow = within(-slope * 0.78) * (1 - wet);
+    const glow = within(slope * 3) * 0.8 * (1 - wet);
     for (let c = 0; c < 3; c++) {
-      const ground = (land[c] + (water[c] - land[c]) * wet) * k;
-      p[i + c] = ground + (text[c] - ground) * ink;
+      let v = land[c] + (water[c] - land[c]) * wet;
+      v += (low[c] - v) * shadow;
+      v += (high[c] - v) * glow;
+      v += (road[c] - v) * warm * 0.9;
+      p[i + c] = v + (text[c] - v) * ink;
     }
   }
   g.putImageData(image, 0, 0);
