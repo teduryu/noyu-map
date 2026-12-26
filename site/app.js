@@ -169,7 +169,7 @@ function paint(canvas, pale, shade, night) {
     const bright = (Math.min(r, gr, b) + r * 0.3 + gr * 0.59 + b * 0.11) / 2;
     const wet = within((b - r - 6) / 46); // 水色の度合い
     const warm = within((r - b - 20) / 90); // 道路と等高線の橙色の度合い
-    const ink = within(Math.max(0, (255 - bright) / 190 - wet * 0.19 - warm * 0.35) * 1.15); // 文字や線の濃さ
+    const ink = within(Math.max(0, (255 - bright) / 190 - wet * 0.19 - warm * (night ? 0.55 : 0.35)) * 1.15); // 文字や線の濃さ
     const slope = relief && relief[i + 3] > 250 ? (relief[i] - FLAT) / 255 : 0;
     const shadow = within(-slope * 0.78) * (1 - wet);
     const glow = within(slope * 3) * 0.8 * (1 - wet);
