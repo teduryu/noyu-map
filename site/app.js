@@ -177,7 +177,7 @@ function paint(canvas, pale, shade, night) {
       let v = land[c] + (water[c] - land[c]) * wet;
       v += (low[c] - v) * shadow;
       v += (high[c] - v) * glow;
-      v += (road[c] - v) * warm * 0.9;
+      v += (road[c] - v) * warm * warm * 0.95; // 等高線は道路より薄く
       p[i + c] = v + (text[c] - v) * ink;
     }
   }
@@ -277,7 +277,7 @@ function drawPins() {
   for (const group of groups) {
     const members = group.filter((s) => shown.includes(s));
     const lead = members[0];
-    const label = members.map((s) => s.name).join(" / ");
+    const label = members.length > 1 ? `${lead.name} ほか${members.length - 1}件` : lead.name;
     let marker = markers.get(group);
     if (marker && marker.label === label) continue;
     if (marker) marker.remove();
