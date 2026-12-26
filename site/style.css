@@ -60,7 +60,7 @@ h1 small { margin-left: 8px; font-size: 11px; font-weight: 600; color: var(--ink
 .search input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; outline: 0; font-size: 16px; color: var(--ink); appearance: none; }
 .search input::placeholder { color: var(--ink-2); opacity: 1; }
 .search input::-webkit-search-cancel-button { display: none; }
-.search .phone { display: none; }
+.search .phone, .phone-title { display: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 7px; padding: 12px 14px 12px; }
 .chip {
   display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 13px; border-radius: 17px; white-space: nowrap;
@@ -96,6 +96,7 @@ h1 small { margin-left: 8px; font-size: 11px; font-weight: 600; color: var(--ink
 #list h2 { position: sticky; top: 0; z-index: 1; padding: 10px 18px 6px; background: var(--bg); font-size: 12px; font-weight: 700; color: var(--ink-2); }
 #list h2 span { font-weight: 500; margin-left: 6px; }
 .item { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 9px 16px 9px 18px; position: relative; }
+.item:focus-visible { outline-offset: -3px; border-radius: 12px; }
 .item:hover { background: var(--bg-2); }
 .item[aria-current="true"] { background: var(--bg-3); }
 .item .pin-svg { width: 28px; height: 28px; }
@@ -256,7 +257,12 @@ dialog .lead { font-size: 15px; font-weight: 600; }
   .tools { position: absolute; z-index: 18; top: var(--top); left: 0; right: 0; }
   .search { margin: 0 10px; height: 50px; border-radius: 16px; background: var(--bg); box-shadow: var(--shadow-s); }
   .search:focus-within { box-shadow: var(--shadow-s), inset 0 0 0 2px var(--link); }
+  .search { padding-left: 9px; }
   .search .phone { display: grid; }
+  .search .desk { display: none; }
+  .phone-title { display: block; margin-right: auto; order: -1; font-size: 15px; font-weight: 700; }
+  .phone-title small { margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--ink-2); }
+  .phone-title:has(+ .reset:not([hidden])) { display: none; }
   .search #q-clear:not([hidden]) + .phone { display: none; }
   .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 9px 10px 12px; }
   .chips::-webkit-scrollbar { display: none; }

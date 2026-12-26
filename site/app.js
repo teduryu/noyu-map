@@ -756,7 +756,7 @@ if (map) {
   toast("地図を読み込めませんでした。一覧は使えます");
 }
 
-for (const query of [phone, wide]) query.addEventListener("change", () => { detailSheet.node.classList.remove("drag"); layout(); });
+for (const query of [phone, wide]) query.addEventListener("change", () => { layout(); if (state.current) reveal(state.current, 0); });
 addEventListener("resize", layout);
 
 layout();

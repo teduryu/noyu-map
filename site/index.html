@@ -48,7 +48,8 @@
 
       <div class="tools">
         <div class="search">
-          <svg class="i"><use href="#i-search"/></svg>
+          <svg class="mark phone" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M10.5 8c-2.4 3 2.4 4.5 0 7.5M16 6.5c-2.4 3 2.4 5 0 9M21.5 8c-2.4 3 2.4 4.5 0 7.5M6.5 19.5c1.5 4.5 5 6 9.5 6s8-1.5 9.5-6"/></svg>
+          <svg class="i desk"><use href="#i-search"/></svg>
           <input id="q" type="search" placeholder="湯の名前・地名でさがす" aria-label="湯の名前・地名でさがす" autocomplete="off" enterkeyhint="search">
           <button type="button" id="q-clear" class="icon-btn" aria-label="検索の文字を消す" hidden><svg class="i"><use href="#i-x"/></svg></button>
           <button type="button" class="icon-btn phone" data-open="about" aria-label="見かたと、このサイトについて"><svg class="i"><use href="#i-info"/></svg></button>
@@ -68,6 +69,7 @@
         <button type="button" class="grip" aria-label="一覧を広げる・たたむ"></button>
         <div class="sheet-head">
           <p class="count" id="count" aria-live="polite"></p>
+          <span class="phone-title" aria-hidden="true">全国野湯マップ<small>試作</small></span>
           <button type="button" class="reset" id="reset" hidden>条件を消す</button>
         </div>
         <button type="button" class="caution-line" data-open="notice">
