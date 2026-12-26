@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; height: 100dvh; display: flex; flex-direction: column;
+  font: 14px/1.6 system-ui, "Yu Gothic UI", "Hiragino Sans", sans-serif; color: #1f2624; background: #fff;
+}
+header { padding: 8px 14px; border-bottom: 1px solid #d8dedb; }
+h1 { margin: 0; font-size: 18px; }
+h1 small { font-size: 12px; font-weight: normal; color: #5b6663; }
+.warning { margin: 6px 0 0; padding: 6px 10px; background: #fff4d6; border-left: 4px solid #d08a00; font-size: 12px; }
+main { flex: 1; min-height: 0; display: flex; }
+.panel { width: 320px; display: flex; flex-direction: column; border-right: 1px solid #d8dedb; min-height: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px 12px; padding: 10px 14px 4px; }
+.legend, #count { margin: 0; padding: 2px 14px; font-size: 12px; color: #5b6663; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 3px; }
+.dot.noyu { background: #c0392b; }
+.dot.semi { background: #1f6fb2; }
+#list { list-style: none; margin: 6px 0 0; padding: 0; overflow-y: auto; flex: 1; border-top: 1px solid #d8dedb; }
+#list button {
+  display: block; width: 100%; text-align: left; padding: 8px 14px; border: 0; border-bottom: 1px solid #eceff0;
+  background: none; font: inherit; color: inherit; cursor: pointer;
+}
+#list button:hover, #list button[aria-current="true"] { background: #eef5f2; }
+#list .sub { display: block; font-size: 12px; color: #5b6663; }
+#list .closed strong { color: #6d7573; }
+#map { flex: 1; min-width: 0; }
+.detail { min-width: 220px; }
+.detail h2 { margin: 0 0 4px; font-size: 15px; }
+.detail dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; }
+.detail dt { color: #5b6663; white-space: nowrap; }
+.detail dd { margin: 0; overflow-wrap: anywhere; }
+.detail h3 { margin: 8px 0 2px; font-size: 13px; }
+.detail .alert, #list .sub.alert { color: #9a4a00; font-weight: 600; }
+.detail ul.links { margin: 0; padding-left: 1.2em; list-style: disc; overflow-wrap: anywhere; }
+.detail ul.links li { margin: 2px 0; padding: 0; border: 0; }
+.detail .tag { margin-left: 6px; padding: 0 4px; border: 1px solid #c5ceca; border-radius: 3px; color: #5b6663; font-size: 11px; white-space: nowrap; }
+#list .detail { padding: 8px 14px 12px; background: #f6f8f7; border-bottom: 1px solid #d8dedb; }
+
+@media (max-width: 700px) {
+  body { height: auto; min-height: 100dvh; }
+  main { flex-direction: column-reverse; }
+  .panel { width: auto; border-right: 0; }
+  #list { max-height: none; overflow: visible; }
+  #map { flex: none; height: 60dvh; }
+}

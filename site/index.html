@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>全国野湯マップ(試作)</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>全国野湯マップ <small>試作</small></h1>
+    <p class="warning">野湯は管理されていない場所です。有毒ガス・熱湯・熊・増水などで命に関わることがあります。掲載は入浴の安全や立入の許可を保証しません。現地の看板と立入規制に従ってください。</p>
+  </header>
+
+  <main>
+    <section class="panel" aria-label="絞り込みと一覧">
+      <div class="filters">
+        <label>都道府県
+          <select id="pref"><option value="">すべて</option></select>
+        </label>
+        <label><input type="checkbox" class="kind" value="野湯" checked> <span class="dot noyu"></span>野湯</label>
+        <label><input type="checkbox" class="kind" value="準野湯" checked> <span class="dot semi"></span>準野湯</label>
+        <label><input type="checkbox" class="kind" value="閉鎖・消滅"> 閉鎖・消滅も一覧に出す</label>
+      </div>
+      <p class="legend">塗りのピン=地点の座標 / 点線の輪=目安の位置(実際の湯とずれることがあります) / 灰色=閉鎖や通行規制の情報あり</p>
+      <p class="legend">座標と紹介記事は各出典サイトのものです。掲載の削除・修正の依頼は<a href="https://github.com/teduryu/noyu-map/issues" target="_blank" rel="noopener">GitHub</a>へ。</p>
+      <p id="count" aria-live="polite"></p>
+      <ul id="list"></ul>
+    </section>
+    <div id="map" aria-label="地図"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
