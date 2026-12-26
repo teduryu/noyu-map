@@ -76,9 +76,9 @@ function toast(text) {
 
 // 検索では、全角と半角、カタカナとひらがな、空白の違いを無視する
 const fold = (text) =>
-  text.normalize("NFKC").toLowerCase()
+  text.normalize("NFKC").toLowerCase().replace(/ヶ/g, "ケ")
     .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
-    .replace(/ヶ|ケ/g, "け").replace(/[ノ之]/g, "の").replace(/[()・]/g, "");
+    .replace(/[の之]/g, "の").replace(/[()・]/g, "");
 
 const spots = window.NOYU;
 const byKey = new Map();
@@ -116,7 +116,7 @@ let base = null;
 function createMap() {
   const created = L.map("map", {
     zoomControl: false, zoomSnap: 0.5, minZoom: 4, maxZoom: 18, zoomAnimation: !calm.matches, fadeAnimation: !calm.matches,
-    maxBounds: [[15, 108], [54, 168]], maxBoundsViscosity: 0.6,
+    maxBounds: [[-30, 90], [66, 185]], maxBoundsViscosity: 0.6,
   });
   created.attributionControl.setPrefix(false);
   created.attributionControl.addAttribution(
@@ -205,6 +205,7 @@ const LAYERS = {
   "写真": { thumb: ["seamlessphoto", "jpg"], make: () => L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg", { minZoom: 4, minNativeZoom: 5, maxZoom: 18 }) },
 };
 let layerName = "標準";
+const SAMPLE = { z: 11, x: 1812, y: 803 };
 
 function setLayer(name) {
   layerName = name;
@@ -218,7 +219,7 @@ function buildLayers() {
     const image = el("span", { class: "thumb" });
     const button = el("button", { type: "button", "aria-pressed": "false" }, image, name);
     button.dataset.layer = name;
-    button.dataset.thumb = tileUrl(...thumb, { z: 11, x: 1810, y: 799 });
+    button.dataset.thumb = tileUrl(...thumb, SAMPLE);
     button.addEventListener("click", () => { setLayer(name); toggleLayers(false); });
     $("layers").append(button);
   }
@@ -229,6 +230,10 @@ function toggleLayers(open) {
   $("layers-btn").setAttribute("aria-expanded", String(open));
   if (open) {
     for (const button of $("layers").children) button.firstChild.style.backgroundImage = `url(${button.dataset.thumb})`;
+    const canvas = el("canvas", { width: 256, height: 256 });
+    Promise.all([loadImage(tileUrl("pale", "png", SAMPLE)), loadImage(tileUrl("hillshademap", "png", SAMPLE))])
+      .then(([pale, shade]) => { paint(canvas, pale, shade, dark.matches); $("layers").firstChild.firstChild.replaceChildren(canvas); })
+      .catch(() => {});
   }
 }
 
@@ -376,7 +381,7 @@ function render({ move = false } = {}) {
     const button = el("button", { type: "button", class: "ghost" }, "条件を消す");
     button.style.marginTop = "16px";
     button.addEventListener("click", reset);
-    box.append(el("div", { class: "empty" }, el("strong", {}, "条件に合う湯がありません"), "言葉を短くするか、条件を減らしてください。", el("br"), button));
+    box.append(el("div", { class: "empty" }, el("strong", {}, "条件に合う湯がありません"), "漢字で入れるか、言葉を短くしてみてください。", el("br"), button));
   }
   $("list").replaceChildren(box);
   if (move) $("list").scrollTop = 0;
@@ -642,7 +647,7 @@ class Sheet {
   }
 }
 
-const listSheet = new Sheet($("list-sheet"), "half");
+const listSheet = new Sheet($("list-sheet"), "peek");
 const detailSheet = new Sheet($("detail-sheet"), "half");
 
 // 出典の表示とメッセージを、引き出しの上に出す
@@ -706,6 +711,7 @@ $("q").addEventListener("focus", () => {
   if (state.current) closeSpot();
   if (phone.matches) listSheet.to("full");
 });
+$("list").addEventListener("touchmove", () => $("q").blur(), { passive: true });
 $("q-clear").addEventListener("click", () => { $("q").value = ""; state.words = []; render({ move: true }); $("q").focus(); });
 $("reset").addEventListener("click", reset);
 $("close").addEventListener("click", closeSpot);

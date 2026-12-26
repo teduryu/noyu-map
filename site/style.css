@@ -1,26 +1,45 @@
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#ffffff, #151c1d);
-  --bg-2: light-dark(#f3f6f5, #1f2829);
-  --bg-3: light-dark(#e8edeb, #2a3536);
-  --ink: light-dark(#13201f, #ecf1ef);
-  --ink-2: light-dark(#566462, #a3b1ae);
-  --line: light-dark(#e4eae8, #2a3435);
-  --link: light-dark(#0c6470, #7fd0d8);
-  --noyu: light-dark(#cf4526, #ee6a48);
-  --semi: light-dark(#1f63b0, #5b9df0);
-  --gray: light-dark(#76817f, #8d9997);
-  --warn-bg: light-dark(#fff2da, #382a14);
-  --warn-ink: light-dark(#7d4300, #ffcd86);
-  --strong: light-dark(#13201f, #ecf1ef);
-  --on-strong: light-dark(#ffffff, #13201f);
-  --map-bg: light-dark(#c3dfe2, #10272e);
+  --bg: #ffffff;
+  --bg-2: #f3f6f5;
+  --bg-3: #e8edeb;
+  --ink: #13201f;
+  --ink-2: #566462;
+  --line: #e4eae8;
+  --link: #0c6470;
+  --noyu: #cf4526;
+  --semi: #1f63b0;
+  --gray: #76817f;
+  --warn-bg: #fff2da;
+  --warn-ink: #7d4300;
+  --strong: #13201f;
+  --on-strong: #ffffff;
+  --map-bg: #c3dfe2;
   --shadow: 0 1px 2px rgb(10 30 30 / .10), 0 10px 32px rgb(10 30 30 / .16);
   --shadow-s: 0 1px 2px rgb(10 30 30 / .14), 0 3px 10px rgb(10 30 30 / .12);
   --r: 20px;
   --gap: 14px;
   --ease: cubic-bezier(.22, .9, .3, 1);
   --side: 384px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151c1d;
+    --bg-2: #1f2829;
+    --bg-3: #2a3536;
+    --ink: #ecf1ef;
+    --ink-2: #a3b1ae;
+    --line: #2a3435;
+    --link: #7fd0d8;
+    --noyu: #ee6a48;
+    --semi: #5b9df0;
+    --gray: #8d9997;
+    --warn-bg: #382a14;
+    --warn-ink: #ffcd86;
+    --strong: #ecf1ef;
+    --on-strong: #13201f;
+    --map-bg: #10272e;
+  }
 }
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -181,7 +200,8 @@ h1 small { margin-left: 8px; font-size: 11px; font-weight: 600; color: var(--ink
 .layers { position: absolute; right: 54px; top: 0; display: flex; gap: 6px; padding: 10px; background: var(--bg); border-radius: 18px; box-shadow: var(--shadow); animation: pop .18s var(--ease); }
 @keyframes pop { from { opacity: 0; transform: scale(.95); } }
 .layers button { width: 76px; text-align: center; font-size: 12px; font-weight: 600; color: var(--ink-2); }
-.layers .thumb { display: block; width: 76px; height: 58px; margin-bottom: 5px; border-radius: 12px; background: var(--bg-3) center / 160px; }
+.layers .thumb { display: block; width: 76px; height: 58px; margin-bottom: 5px; border-radius: 12px; background: var(--bg-3) center / cover; overflow: hidden; }
+.layers canvas { display: block; width: 100%; height: 100%; object-fit: cover; }
 .layers button[aria-pressed="true"] { color: var(--ink); }
 .layers button[aria-pressed="true"] .thumb { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4.5px var(--noyu); }
 .legend { position: absolute; z-index: 14; right: var(--gap); bottom: 34px; display: flex; gap: 14px; padding: 7px 14px 7px 10px; border-radius: 13px; background: var(--bg); box-shadow: var(--shadow-s); font-size: 12px; font-weight: 600; color: var(--ink-2); }
