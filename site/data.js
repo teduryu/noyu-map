@@ -635,14 +635,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2021年8月",
+  "articleUrl": "https://www.bepal.net/archives/168418",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "噴泉丘から70〜78℃超湧出、川水混合箇所で入浴",
+  "statusUrl": "https://www.bepal.net/archives/168418",
+  "season": "積雪・増水注意",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "熱湯の噴出あり。熊に注意",
   "note": "",
   "links": [
@@ -666,19 +666,19 @@ window.NOYU = [
   "name": "阿寒川 フレの湯",
   "city": "釧路市",
   "kind": "野湯",
-  "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "precision": "目安",
+  "lastVisit": "2022年10月",
+  "lastVisitUrl": "https://www.omoroionnsenn.com/entry/2022/10/19/051947",
+  "article": "2022年10月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2022/10/19/051947",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "熊に注意",
-  "note": "",
+  "statusNote": "阿寒川ほとり。42.3℃と36〜37℃の湯船",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2022/10/19/051947",
+  "season": "厳冬期アプローチ困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "熊に注意。阿寒摩周国立公園内・熊(ヒグマ)注意",
+  "note": "Ynosis掲載の目安座標",
   "links": [
    {
     "url": "https://abdominalpore.hatenablog.com/entry/2020/04/09/221930",
@@ -703,8 +703,17 @@ window.NOYU = [
     "site": "BE-PAL",
     "title": "【ソロ秘湯】”涼”を求めて！夏こそ行きたい秘湯３選",
     "tag": ""
+   },
+   {
+    "url": "https://www.ynosis.jp/facilities/2964",
+    "site": "Ynosis",
+    "title": "阿寒川 フレの湯（野湯）",
+    "tag": ""
    }
-  ]
+  ],
+  "lat": 43.4227,
+  "lon": 144.1397,
+  "coordSource": "https://www.ynosis.jp/facilities/2964"
  },
  {
   "id": 94,
@@ -712,19 +721,19 @@ window.NOYU = [
   "name": "阿寒川 手水の湯",
   "city": "釧路市",
   "kind": "野湯",
-  "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "precision": "目安",
+  "lastVisit": "2022年10月",
+  "lastVisitUrl": "https://www.omoroionnsenn.com/entry/2022/10/19/051947",
+  "article": "2022年10月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2022/10/19/051947",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "急斜面。熊に注意",
-  "note": "",
+  "statusNote": "フレの湯すぐ隣。岩場湧出とステンレス浴槽(約40℃)",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2022/10/19/051947",
+  "season": "厳冬期困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "急斜面。熊に注意。熊(ヒグマ)注意",
+  "note": "隣接するフレの湯のYnosis座標を目安として使用",
   "links": [
    {
     "url": "https://abdominalpore.hatenablog.com/entry/2020/04/09/195013",
@@ -738,7 +747,10 @@ window.NOYU = [
     "title": "阿寒川のほとりに湧く赤いお湯「フレの湯＆手水の湯」",
     "tag": ""
    }
-  ]
+  ],
+  "lat": 43.4227,
+  "lon": 144.1397,
+  "coordSource": "https://www.ynosis.jp/facilities/2964"
  },
  {
   "id": 95,
@@ -1043,19 +1055,19 @@ window.NOYU = [
   "name": "幌加美里別温泉(幌別美里別温泉)",
   "city": "足寄町",
   "kind": "野湯",
-  "precision": "未確認",
+  "precision": "非公開",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2012年10月",
+  "articleUrl": "https://onsenshouyou.net/archives/41281",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "ぬるい",
-  "note": "",
+  "statusNote": "出典(温泉逍遥)が所在地詳細の記述を自粛",
+  "statusUrl": "https://onsenshouyou.net/archives/41281",
+  "season": "積雪・低温で入浴困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "ぬるい。ぬる湯(約30℃)・熊(ヒグマ)・林道チェーンあり",
+  "note": "出典(温泉逍遥)が所在地詳細の記述を自粛",
   "links": [
    {
     "url": "https://onsenshouyou.net/archives/41281",
@@ -1230,19 +1242,19 @@ window.NOYU = [
   "name": "旭岳山麓 弘法の湯群(岩の湯・ピラの湯)",
   "city": "東川町",
   "kind": "野湯",
-  "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "precision": "非公開",
+  "lastVisit": "2012年9月",
+  "lastVisitUrl": "https://onsenshouyou.net/archives/41280",
+  "article": "2012年10月",
+  "articleUrl": "https://onsenshouyou.net/archives/41280",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "藪と泥。熊に注意",
-  "note": "",
+  "statusNote": "出典(温泉逍遥)が経路詳細の記述を自粛",
+  "statusUrl": "https://onsenshouyou.net/archives/41280",
+  "season": "残雪期以外は泥濘・低温",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "藪と泥。熊に注意。ぬる湯(約33℃)・湿原泥濘・熊(ヒグマ)",
+  "note": "出典(温泉逍遥)が経路詳細の記述を自粛",
   "links": [
    {
     "url": "https://onsenshouyou.net/archives/41280",
@@ -1603,14 +1615,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2021年8月",
+  "articleUrl": "https://abdominalpore.hatenablog.com/entry/2021/08/21/222841",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "別名奥登川冷泉。2008年以降の状況未確認",
+  "statusUrl": "http://505060.blog12.fc2.com/blog-entry-592.html",
+  "season": "冬季積雪",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "約11℃の冷泉",
   "note": "",
   "links": [
@@ -1815,6 +1827,46 @@ window.NOYU = [
     "site": "ゆる～と",
     "title": "吹上露天の湯",
     "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "pref": "北海道",
+  "name": "ニセコ馬場川の湯・小湯沼",
+  "city": "蘭越町",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年10月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2026/10/31/055025",
+  "status": "立入規制の情報",
+  "statusNote": "大湯沼からの山道に立ち入り危険の看板・遊歩道閉鎖の情報あり",
+  "statusUrl": "https://loghouseniseko.com/niseko/blog/3508/",
+  "season": "積雪期アクセス困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "硫化水素・泥底・熊(ヒグマ)・立ち入り危険看板あり",
+  "note": "出典で詳細位置非公開・立入規制の情報あり",
+  "links": [
+   {
+    "url": "https://www.omoroionnsenn.com/entry/2026/10/31/055025",
+    "site": "めっちゃおもろい温泉ぷらす",
+    "title": "ニセコ小湯沼",
+    "tag": "出典"
+   },
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-h.html",
+    "site": "やっぱり野湯が好き",
+    "title": "地方別の野湯紹介ページ",
+    "tag": "出典"
+   },
+   {
+    "url": "https://onsenshouyou.net/archives/45637",
+    "site": "温泉逍遥",
+    "title": "ニセコ小湯沼　2013年10月下旬",
+    "tag": "出典"
    }
   ]
  },
@@ -2114,6 +2166,108 @@ window.NOYU = [
   "coordSource": "https://hotspring-explorer.com/onsen/PvUQPvNO1n8eY2qLiHoJ/"
  },
  {
+  "id": 245,
+  "pref": "北海道",
+  "name": "カバの沢川 湯の滝",
+  "city": "新得町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年9月",
+  "articleUrl": "https://hotspring-explorer.com/onsen/K2EyZgOIXBU0uKeJ2Hno/",
+  "status": "",
+  "statusNote": "林道ゲートから徒歩で到達する野湯",
+  "statusUrl": "https://www.kitakaido.com/tokathi/shintoku/shintoku_13.html",
+  "season": "冬季不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "熊(ヒグマ)・林道状況に注意",
+  "note": "",
+  "links": [
+   {
+    "url": "https://www.kitakaido.com/tokathi/shintoku/shintoku_13.html",
+    "site": "道北の釣りと旅",
+    "title": "カバの沢川 湯の滝",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/K2EyZgOIXBU0uKeJ2Hno/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "カバの沢川 湯の滝",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 247,
+  "pref": "北海道",
+  "name": "沖野温泉",
+  "city": "白老町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2023年11月",
+  "articleUrl": "https://www.jake.cc/2023/11/16/%E6%B2%96%E9%87%8E%E6%B8%A9%E6%B3%89-%EF%BC%88%E3%83%9D%E3%83%B3%E3%83%99%E3%83%84%E5%B7%9D%E6%B8%A9%E6%B3%89%EF%BC%89/",
+  "status": "",
+  "statusNote": "山中徒歩で到達する野湯",
+  "statusUrl": "https://www.jake.cc/2023/11/16/%E6%B2%96%E9%87%8E%E6%B8%A9%E6%B3%89-%EF%BC%88%E3%83%9D%E3%83%B3%E3%83%99%E3%83%84%E5%B7%9D%E6%B8%A9%E6%B3%89%EF%BC%89/",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "熊(ヒグマ)・山中徒歩",
+  "note": "",
+  "links": [
+   {
+    "url": "https://www.jake.cc/2023/11/16/%E6%B2%96%E9%87%8E%E6%B8%A9%E6%B3%89-%EF%BC%88%E3%83%9D%E3%83%B3%E3%83%99%E3%83%84%E5%B7%9D%E6%B8%A9%E6%B3%89%EF%BC%89/",
+    "site": "温泉備忘録",
+    "title": "沖野温泉（ポンベツ川温泉）",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/AA94w3ATuEPyMYEMt0Yp/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "沖野温泉",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 249,
+  "pref": "北海道",
+  "name": "雷電朝日温泉跡",
+  "city": "岩内町",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2023年10月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2023/10/08/065749",
+  "status": "",
+  "statusNote": "雷電温泉入口付近の廃業旅館露天風呂跡",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2023/10/08/065749",
+  "season": "",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "廃業跡のため立入・安全に注意",
+  "note": "",
+  "links": [
+   {
+    "url": "https://www.omoroionnsenn.com/entry/2023/10/08/065749",
+    "site": "めっちゃおもろい温泉ぷらす",
+    "title": "雷電朝日温泉跡",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/u2hc3qDZnNW71h65RbVp/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "雷電湯元朝日温泉跡",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
   "id": 117,
   "pref": "青森県",
   "name": "恐山 小地獄釜の湯",
@@ -2356,19 +2510,19 @@ window.NOYU = [
   "name": "下湯ダム上流の野湯",
   "city": "青森市",
   "kind": "野湯",
-  "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "precision": "非公開",
+  "lastVisit": "2014年10月",
+  "lastVisitUrl": "https://onsenshouyou.net/archives/53306",
+  "article": "2015年5月",
+  "articleUrl": "https://onsenshouyou.net/archives/53306",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "冬季は到達不可",
-  "note": "",
+  "statusNote": "出典(温泉逍遥)が地図による特定を控え",
+  "statusUrl": "https://onsenshouyou.net/archives/53306",
+  "season": "積雪・厳冬期困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "冬季は到達不可。源泉80℃超の熱湯・未舗装悪路・増水注意",
+  "note": "出典(温泉逍遥)が地図による特定を控え",
   "links": [
    {
     "url": "https://onsenshouyou.net/archives/53306",
@@ -2491,6 +2645,40 @@ window.NOYU = [
   "lat": 40.677306,
   "lon": 140.784917,
   "coordSource": "https://hotspring-explorer.com/onsen/KpwbEoWPl4Dr26oMXV5M/"
+ },
+ {
+  "id": 272,
+  "pref": "青森県",
+  "name": "新湯（青森県）",
+  "city": "非公開",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2025年7月",
+  "articleUrl": "https://www.tan-ken.com/ja/blog/rg3yynu7d0",
+  "status": "",
+  "statusNote": "天然湯船、ややぬるめ・炭酸味",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "温暖期推奨",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "アブ・増水・熊",
+  "note": "出典で詳細位置非公開",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "新湯（青森県）",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.tan-ken.com/ja/blog/rg3yynu7d0",
+    "site": "秘湯マップ",
+    "title": "東北の野湯12選",
+    "tag": ""
+   }
+  ]
  },
  {
   "id": 128,
@@ -2783,14 +2971,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2026年11月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2026/11/21/065444",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "2026年11月記事・2025年6月TV放送あり。険しい斜面",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2026/11/21/065444",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "湯温の変動が大きい。深い",
   "note": "",
   "links": [
@@ -2811,6 +2999,12 @@ window.NOYU = [
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "クレーターの湯",
     "tag": ""
+   },
+   {
+    "url": "https://www.omoroionnsenn.com/entry/2026/11/21/065444",
+    "site": "めっちゃおもろい温泉ぷらす",
+    "title": "鬼首「黒玉の湯」＆「クレータの湯」",
+    "tag": ""
    }
   ]
  },
@@ -2823,14 +3017,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2026年11月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2026/11/21/065444",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "噴気口90℃超、川水と交わる浅い箇所で入浴",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2026/11/21/065444",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "湧出部は75℃を超える",
   "note": "沢との合流点で入浴",
   "links": [
@@ -2869,14 +3063,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2023年7月",
+  "articleUrl": "https://abdominalpore.hatenablog.com/entry/2023/07/29/064909",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
+  "statusNote": "林道沿いの茶色い川を登るアプローチ",
+  "statusUrl": "https://abdominalpore.hatenablog.com/entry/2023/07/29/064909",
   "season": "",
-  "checked": "",
-  "searched": "",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "源泉は50℃を超える",
   "note": "出典でも「赤湯」か確証がないとの記載",
   "links": [
@@ -3013,14 +3207,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2020年6月",
+  "articleUrl": "https://abdominalpore.hatenablog.com/entry/2020/06/02/230558",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
+  "statusNote": "出典ブログ記事あり",
+  "statusUrl": "https://abdominalpore.hatenablog.com/entry/2020/06/02/230558",
   "season": "",
-  "checked": "",
-  "searched": "",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
   "caution": "川底は泥",
   "note": "",
   "links": [
@@ -3086,6 +3280,74 @@ window.NOYU = [
   "lat": 38.15,
   "lon": 140.47,
   "coordSource": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%82%82%E3%81%97%E3%81%8B%E6%B8%A9%E6%B3%89_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29"
+ },
+ {
+  "id": 188,
+  "pref": "宮城県",
+  "name": "鬼首 片山地獄",
+  "city": "大崎市",
+  "kind": "閉鎖・消滅",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "",
+  "statusUrl": "",
+  "season": "",
+  "checked": "",
+  "searched": "",
+  "caution": "",
+  "note": "地熱発電所敷地のため立入禁止・有毒ガス",
+  "links": [
+   {
+    "url": "http://miyagitabi.com/oosaki/katayamajigoku/",
+    "site": "宮城の旅",
+    "title": "片山地獄",
+    "tag": "出典"
+   },
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "地方別の野湯紹介ページ",
+    "tag": "出典"
+   },
+   {
+    "url": "https://onsenshouyou.net/archives/41267",
+    "site": "温泉逍遥",
+    "title": "鬼首　奥の院地獄で尻湯（2012年9月連休）",
+    "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 277,
+  "pref": "宮城県",
+  "name": "吹上沢・紫地獄",
+  "city": "大崎市",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "沢沿いで熱湯湧出",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "熱湯・増水・観光客多い",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "吹上沢・紫地獄",
+    "tag": "出典"
+   }
+  ]
  },
  {
   "id": 1,
@@ -3237,18 +3499,18 @@ window.NOYU = [
   "city": "鹿角市",
   "kind": "野湯",
   "precision": "非公開",
-  "lastVisit": "2014年10月",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "lastVisit": "2020年7月",
+  "lastVisitUrl": "https://yu.xaxxi.net/2020-07-25-ioutori/",
+  "article": "2020年7月",
+  "articleUrl": "https://yu.xaxxi.net/2020-07-25-ioutori/",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "熊に注意",
-  "note": "出典が地図での場所の特定を控えている",
+  "statusNote": "出典(温泉逍遥)が地図による特定を控え",
+  "statusUrl": "https://yu.xaxxi.net/2020-07-25-ioutori/",
+  "season": "積雪・低温で不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "熊に注意。強酸性(pH2.2)・火山ガス(付近の湯沼は立入禁止)・熊",
+  "note": "出典が地図での場所の特定を控えている。出典(温泉逍遥)が地図による特定を控え",
   "links": [
    {
     "url": "https://onsenshouyou.net/archives/50513",
@@ -3260,6 +3522,12 @@ window.NOYU = [
     "url": "https://hotspring-explorer.com/onsen/rwbrYpb47posGNG98lVw/",
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "焼山湯ノ沢 硫黄採りの湯",
+    "tag": ""
+   },
+   {
+    "url": "https://yu.xaxxi.net/2020-07-25-ioutori/",
+    "site": "雨中温泉",
+    "title": "硫黄取りの湯 (2020/7/25)",
     "tag": ""
    }
   ]
@@ -3678,6 +3946,118 @@ window.NOYU = [
   ]
  },
  {
+  "id": 273,
+  "pref": "秋田県",
+  "name": "玉川温泉周辺の野湯（沢）",
+  "city": "仙北市",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2025年7月",
+  "articleUrl": "https://www.tan-ken.com/ja/blog/rg3yynu7d0",
+  "status": "",
+  "statusNote": "渇水期にお湯が流れる沢",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "冬季閉鎖・渇水期推奨",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "強酸性(pH1.2)・硫化水素(付近で死亡事故歴あり)・熊",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "玉川温泉周辺の野湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 274,
+  "pref": "秋田県",
+  "name": "かさ湯",
+  "city": "非公開",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "熱湯湧出・硫黄臭",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "熱湯・硫化水素・熊",
+  "note": "出典で詳細位置非公開",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "かさ湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 275,
+  "pref": "秋田県",
+  "name": "赤湯又沢温泉",
+  "city": "非公開",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年11月",
+  "articleUrl": "https://datazoo.jp/tv/%E3%83%90%E3%82%AB%E3%83%AA%E3%82%BA%E3%83%A0%E3%81%AE%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%83%90%E3%82%AB%E3%82%8A%E3%83%8F%E3%82%AB%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%EF%BC%81/1903763",
+  "status": "",
+  "statusNote": "湯温41.4℃(2026年11月TV放送記録)",
+  "statusUrl": "https://datazoo.jp/tv/%E3%83%90%E3%82%AB%E3%83%AA%E3%82%BA%E3%83%A0%E3%81%AE%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%83%90%E3%82%AB%E3%82%8A%E3%83%8F%E3%82%AB%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%EF%BC%81/1903763",
+  "season": "積雪期到達困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "沢登り難所・増水・熊",
+  "note": "出典で詳細位置非公開",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "赤湯又沢温泉",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 276,
+  "pref": "秋田県",
+  "name": "赤湯又沢右俣右沢温泉",
+  "city": "非公開",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "赤湯又沢支流の野湯",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "積雪期到達困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "沢登り・増水・熊",
+  "note": "出典で詳細位置非公開",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "赤湯又沢右俣右沢温泉",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
   "id": 140,
   "pref": "山形県",
   "name": "石抱温泉",
@@ -3725,6 +4105,46 @@ window.NOYU = [
     "url": "https://hotspring-explorer.com/onsen/zuqBTKVyiMk1butEpq85/",
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "肘折温泉 石抱温泉",
+    "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "pref": "山形県",
+  "name": "瀬見温泉 薬研湯",
+  "city": "最上町",
+  "kind": "閉鎖・消滅",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "",
+  "statusUrl": "",
+  "season": "",
+  "checked": "",
+  "searched": "",
+  "caution": "",
+  "note": "高温のため入浴不可・見学のみ(やまがたへの旅公式)",
+  "links": [
+   {
+    "url": "https://yamagatakanko.com/attractions/detail_10282.html",
+    "site": "やまがたへの旅",
+    "title": "薬研湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://abdominalpore.hatenablog.com/entry/2020/11/15/211752",
+    "site": "abdominalpore",
+    "title": "山形県最上町 瀬見温泉 薬研湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://onsenshouyou.net/archives/50006",
+    "site": "温泉逍遥",
+    "title": "瀬見温泉　薬研湯",
     "tag": ""
    }
   ]
@@ -3896,6 +4316,182 @@ window.NOYU = [
   "coordSource": "https://yuru-to.net/detail.php?oid=4110"
  },
  {
+  "id": 190,
+  "pref": "福島県",
+  "name": "西山神の湯",
+  "city": "柳津町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "川沿いで熱湯が湧出",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "熱湯・増水・熊に注意",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "地方別の野湯紹介ページ",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 250,
+  "pref": "福島県",
+  "name": "小酸川の湯",
+  "city": "猪苗代町",
+  "kind": "野湯",
+  "precision": "目安",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年12月",
+  "articleUrl": "https://onsenoni.com/ja/places/2gyqnym0vg-kozagawa-no-yu",
+  "status": "",
+  "statusNote": "標高約941mの野湯",
+  "statusUrl": "https://www.ynosis.jp/facilities/2252?from=%2Ffacilities%3Farea%3Dtohoku",
+  "season": "積雪期アプローチ困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "硫化水素・熊に注意",
+  "note": "Ynosis掲載の目安座標",
+  "links": [
+   {
+    "url": "https://onsenoni.com/ja/places/2gyqnym0vg-kozagawa-no-yu",
+    "site": "温泉鬼",
+    "title": "小酸川の湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://yuru-to.net/detail.php?oid=56474",
+    "site": "ゆる～と",
+    "title": "小酸川の湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/RQ5STnk4lt6nbgfFXaRU/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "小酸川の湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.ynosis.jp/facilities/2252?from=%2Ffacilities%3Farea%3Dtohoku",
+    "site": "Ynosis",
+    "title": "小酸川の湯",
+    "tag": ""
+   }
+  ],
+  "lat": 37.6222,
+  "lon": 140.2391,
+  "coordSource": "https://www.ynosis.jp/facilities/2252?from=%2Ffacilities%3Farea%3Dtohoku"
+ },
+ {
+  "id": 262,
+  "pref": "福島県",
+  "name": "木賊温泉 岩風呂",
+  "city": "南会津町",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "2017年7月",
+  "lastVisitUrl": "https://www.xn--octt84bmki.com/%E6%97%A5%E5%B8%B0%E3%82%8A%E6%B8%A9%E6%B3%89/tokusa-onsen-iwaburo/",
+  "article": "2026年12月",
+  "articleUrl": "https://minamiaizu.town/recommend/minamiaizu-higaeri-onsen/",
+  "status": "",
+  "statusNote": "2021年10月水害から復旧。24時間・無人・協力金300円",
+  "statusUrl": "https://minamiaizu.town/recommend/minamiaizu-higaeri-onsen/",
+  "season": "増水時休止あり・豪雪地帯",
+  "checked": "2026-12-26",
+  "searched": "公式の情報を確認",
+  "caution": "増水・豪雪・混浴(湯あみ着可)",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://www.xn--octt84bmki.com/%E6%97%A5%E5%B8%B0%E3%82%8A%E6%B8%A9%E6%B3%89/tokusa-onsen-iwaburo/",
+    "site": "秘湯宿.com",
+    "title": "木賊温泉 岩風呂",
+    "tag": "出典"
+   },
+   {
+    "url": "https://minamiaizu.town/recommend/minamiaizu-higaeri-onsen/",
+    "site": "南会津町",
+    "title": "南会津の日帰り温泉ガイド",
+    "tag": "出典"
+   },
+   {
+    "url": "https://yuru-to.net/detail.php?oid=4199",
+    "site": "ゆる～と",
+    "title": "木賊温泉 共同浴場（露天岩風呂）",
+    "tag": ""
+   }
+  ],
+  "lat": 37.059563,
+  "lon": 139.482469,
+  "coordSource": "https://www.navitime.co.jp/poi?spot=02301-14402782"
+ },
+ {
+  "id": 278,
+  "pref": "福島県",
+  "name": "塩沢温泉（只見塩沢川温泉）",
+  "city": "只見町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "炭酸ガスとともに湧出するぬる湯",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "豪雪地帯・積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "滑落・炭酸ガス・増水・熊",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "塩沢温泉（只見塩沢川温泉）",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 279,
+  "pref": "福島県",
+  "name": "湯野上温泉 河原の野湯",
+  "city": "下郷町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "河原に高温の湯が湧出",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+  "season": "積雪期・増水時注意",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "熱湯・増水",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-e.html",
+    "site": "やっぱり野湯が好き",
+    "title": "湯野上温泉 河原の野湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
   "id": 147,
   "pref": "栃木県",
   "name": "湯西川温泉 薬研の湯",
@@ -3939,16 +4535,16 @@ window.NOYU = [
   "city": "那須町",
   "kind": "野湯",
   "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "lastVisit": "2020年8月",
+  "lastVisitUrl": "https://yu.xaxxi.net/2020-08-16-nasuzendana/",
+  "article": "2020年8月",
+  "articleUrl": "https://yu.xaxxi.net/2020-08-16-nasuzendana/",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "自噴硫黄泉とパイプ湯の混合。掘削・堰き止め要",
+  "statusUrl": "https://yu.xaxxi.net/2020-08-16-nasuzendana/",
+  "season": "積雪・低温で困難(夏季推奨)",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "浅くてぬるい",
   "note": "",
   "links": [
@@ -3962,6 +4558,12 @@ window.NOYU = [
     "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
     "site": "やっぱり野湯が好き",
     "title": "地方別の野湯紹介ページ",
+    "tag": ""
+   },
+   {
+    "url": "https://yu.xaxxi.net/2020-08-16-nasuzendana/",
+    "site": "雨中温泉",
+    "title": "那須岳 膳棚の湯",
     "tag": ""
    }
   ]
@@ -4052,20 +4654,60 @@ window.NOYU = [
   "name": "中ノ沢温泉の野湯",
   "city": "日光市",
   "kind": "野湯",
-  "precision": "未確認",
+  "precision": "非公開",
+  "lastVisit": "2021年7月",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/sky_spring",
+  "article": "2021年8月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/sky_spring",
+  "status": "",
+  "statusNote": "出典(前人未到温泉)が高山植物保護のため位置詳細非掲載",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/sky_spring",
+  "season": "厳冬期・積雪期不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "藪こぎと沢歩き。熊に注意。標高約1700m・火山ガス・熱湯・高山植物保護",
+  "note": "2000年代前半の記録。出典(前人未到温泉)が高山植物保護のため位置詳細非掲載",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
+    "site": "やっぱり野湯が好き",
+    "title": "地方別の野湯紹介ページ",
+    "tag": "出典"
+   },
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/sky_spring",
+    "site": "前人未到温泉",
+    "title": "中ノ沢温泉",
+    "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "pref": "栃木県",
+  "name": "郭公温泉跡",
+  "city": "那須塩原市",
+  "kind": "野湯",
+  "precision": "非公開",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2010年1月",
+  "articleUrl": "https://rindoutyaya.seesaa.net/article/201001article_21.html",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "藪こぎと沢歩き。熊に注意",
-  "note": "2000年代前半の記録",
+  "statusNote": "廃業跡。山崩れ・雪崩で崩壊との記録あり",
+  "statusUrl": "https://rindoutyaya.seesaa.net/article/201001article_21.html",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "藪漕ぎ・急斜面・熊・ぬる湯",
+  "note": "出典で詳細位置非公開",
   "links": [
+   {
+    "url": "https://rindoutyaya.seesaa.net/article/201001article_21.html",
+    "site": "rindoutyaya",
+    "title": "郭公温泉跡",
+    "tag": "出典"
+   },
    {
     "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
     "site": "やっぱり野湯が好き",
@@ -4122,6 +4764,46 @@ window.NOYU = [
   "lat": 36.947781,
   "lon": 139.8134,
   "coordSource": "https://hotspring-explorer.com/onsen/9SfXE0ZIB8Oc2DtrAeNh/"
+ },
+ {
+  "id": 194,
+  "pref": "栃木県",
+  "name": "飯盛温泉跡",
+  "city": "那須町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2019年8月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/hell_spring",
+  "status": "",
+  "statusNote": "岩肌から適温〜ぬるめの湯が湧出",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
+  "season": "積雪期登山装備必須",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "登山道・天候急変・火山性ガス",
+  "note": "",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/hell_spring",
+    "site": "前人未到温泉",
+    "title": "那須のスゴい野湯3ヶ所巡り",
+    "tag": "出典"
+   },
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
+    "site": "やっぱり野湯が好き",
+    "title": "地方別の野湯紹介ページ",
+    "tag": "出典"
+   },
+   {
+    "url": "https://onsenshouyou.net/archives/40847",
+    "site": "温泉逍遥",
+    "title": "2011年夏登山　那須岳（その3　牛ヶ首→飯盛温泉跡→弁天温泉バス停）",
+    "tag": ""
+   }
+  ]
  },
  {
   "id": 231,
@@ -4253,16 +4935,16 @@ window.NOYU = [
   "city": "草津町",
   "kind": "野湯",
   "precision": "非公開",
-  "lastVisit": "2012-08-09",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "lastVisit": "2026年10月",
+  "lastVisitUrl": "https://www.yamareco.com/modules/yamareco/detail-10440809.html",
+  "article": "2026年10月",
+  "articleUrl": "https://www.yamareco.com/modules/yamareco/detail-10440809.html",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "2026年に草津白根山噴火警戒レベル1へ引下げ。強酸性pH1前後",
+  "statusUrl": "https://www.yamareco.com/modules/yamareco/detail-10440809.html",
+  "season": "積雪期・厳冬期不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "硫化水素が充満していたとの記載",
   "note": "命に関わる危険があるためピンを出さない",
   "links": [
@@ -4300,6 +4982,12 @@ window.NOYU = [
     "url": "https://hotspring-explorer.com/onsen/tTicuMYMmKG7Xheo72yi/",
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "香草温泉",
+    "tag": ""
+   },
+   {
+    "url": "https://www.yamareco.com/modules/yamareco/detail-10440809.html",
+    "site": "ヤマレコ",
+    "title": "毒水沢 草津白根山(2026-10-18)",
     "tag": ""
    }
   ]
@@ -4455,6 +5143,68 @@ window.NOYU = [
   ]
  },
  {
+  "id": 280,
+  "pref": "群馬県",
+  "name": "銅粉の湯",
+  "city": "嬬恋村",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "2025年9月",
+  "lastVisitUrl": "https://www.tan-ken.com/ja/onsen/5623f043-2fa5-40cc-8ecb-99cac7737c38",
+  "article": "2025年9月",
+  "articleUrl": "https://www.tan-ken.com/ja/onsen/5623f043-2fa5-40cc-8ecb-99cac7737c38",
+  "status": "",
+  "statusNote": "強酸性硫黄泉(35〜42℃)。先人が作った湯船あり",
+  "statusUrl": "https://www.tan-ken.com/ja/onsen/5623f043-2fa5-40cc-8ecb-99cac7737c38",
+  "season": "積雪期到達困難",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "強酸性・硫化水素・滑落・藪漕ぎ・熊",
+  "note": "",
+  "links": [
+   {
+    "url": "https://www.tan-ken.com/ja/onsen/5623f043-2fa5-40cc-8ecb-99cac7737c38",
+    "site": "秘湯マップ",
+    "title": "銅粉の湯",
+    "tag": "出典"
+   },
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
+    "site": "やっぱり野湯が好き",
+    "title": "銅粉の湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 281,
+  "pref": "群馬県",
+  "name": "万座橘の湯",
+  "city": "嬬恋村",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "万座エリアの野湯",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "硫化水素・熊",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-k.html",
+    "site": "やっぱり野湯が好き",
+    "title": "万座橘の湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
   "id": 217,
   "pref": "千葉県",
   "name": "田んぼの中の茶水",
@@ -4463,14 +5213,14 @@ window.NOYU = [
   "precision": "非公開",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2026年10月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2026/10/26/054208",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "ウーロン茶色の冷鉱泉。私有地・農地周辺",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2026/10/26/054208",
+  "season": "低温(冷泉)",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "冷鉱泉。田の中なので持ち主の有無は不明",
   "note": "出典が場所を明かしていない",
   "links": [
@@ -4660,16 +5410,16 @@ window.NOYU = [
   "city": "新島村",
   "kind": "野湯",
   "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "lastVisit": "2020年4月",
+  "lastVisitUrl": "https://abdominalpore.hatenablog.com/entry/2020/05/10/171504",
+  "article": "2020年5月",
+  "articleUrl": "https://abdominalpore.hatenablog.com/entry/2020/05/10/171504",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "漁船スロープ海際からぬる湯湧出。満潮時海没",
+  "statusUrl": "https://abdominalpore.hatenablog.com/entry/2020/05/10/171504",
+  "season": "潮位限定",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "満潮時は水没。水着着用",
   "note": "",
   "links": [
@@ -4805,6 +5555,114 @@ window.NOYU = [
   "coordSource": "https://hotspring-explorer.com/onsen/058oQcECBREOWWmjnixn/"
  },
  {
+  "id": 263,
+  "pref": "東京都",
+  "name": "湯の浜露天温泉",
+  "city": "新島村",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "2024年2月",
+  "lastVisitUrl": "https://www.navitime.co.jp/poi?spot=02301-t466",
+  "article": "2026年12月",
+  "articleUrl": "https://niijima-info.jp/spot/2390/",
+  "status": "",
+  "statusNote": "無料・24時間・年中無休(不定期清掃あり)。水着着用必須",
+  "statusUrl": "https://niijima-info.jp/spot/2390/",
+  "season": "通年・24時間",
+  "checked": "2026-12-26",
+  "searched": "公式の情報を確認",
+  "caution": "混浴(水着必須)",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://niijima-info.jp/spot/2390/",
+    "site": "新島観光協会",
+    "title": "湯の浜露天温泉",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=02301-t466",
+    "site": "NAVITIME",
+    "title": "湯の浜露天温泉",
+    "tag": ""
+   }
+  ],
+  "lat": 34.364148,
+  "lon": 139.242414,
+  "coordSource": "https://www.navitime.co.jp/poi?spot=02301-t466"
+ },
+ {
+  "id": 264,
+  "pref": "東京都",
+  "name": "洞輪沢温泉",
+  "city": "八丈町",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年6月",
+  "articleUrl": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/borawazawa/",
+  "status": "",
+  "statusNote": "無料・9:00〜21:00・月曜定休。源泉41.2℃",
+  "statusUrl": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/borawazawa/",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "公式の情報を確認",
+  "caution": "石鹸シャンプー使用不可",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/borawazawa/",
+    "site": "八丈町",
+    "title": "洞輪沢温泉",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spt=00004.13165700014",
+    "site": "NAVITIME",
+    "title": "洞輪沢温泉",
+    "tag": ""
+   }
+  ],
+  "lat": 33.07466,
+  "lon": 139.838667,
+  "coordSource": "https://www.navitime.co.jp/poi?spt=00004.13165700014"
+ },
+ {
+  "id": 282,
+  "pref": "東京都",
+  "name": "裏見ヶ滝温泉",
+  "city": "八丈町",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年10月",
+  "articleUrl": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/uramigataki/",
+  "status": "",
+  "statusNote": "無料・9:00〜21:00・年中無休。源泉61.1℃",
+  "statusUrl": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/uramigataki/",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "公式の情報を確認",
+  "caution": "混浴(水着必須)・石鹸シャンプー不可",
+  "note": "",
+  "links": [
+   {
+    "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/uramigataki/",
+    "site": "八丈町",
+    "title": "裏見ヶ滝温泉",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.hachijo.gr.jp/hotspring/uramigataki/",
+    "site": "八丈島観光協会",
+    "title": "裏見ヶ滝温泉",
+    "tag": ""
+   }
+  ]
+ },
+ {
   "id": 157,
   "pref": "新潟県",
   "name": "燕温泉 河原の湯",
@@ -4932,6 +5790,34 @@ window.NOYU = [
   "lat": 36.8979,
   "lon": 138.1293,
   "coordSource": "https://tan-ken.com/ja/onsen/90b8e38a-44f2-4a5f-91a6-524790168f96"
+ },
+ {
+  "id": 195,
+  "pref": "新潟県",
+  "name": "燕温泉 仙人の湯",
+  "city": "妙高市",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "河原の湯の奥にある半洞窟風の湯船",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-c.html",
+  "season": "冬季閉鎖",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "落石・虫・熊に注意",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-c.html",
+    "site": "やっぱり野湯が好き",
+    "title": "地方別の野湯紹介ページ",
+    "tag": "出典"
+   }
+  ]
  },
  {
   "id": 235,
@@ -5284,6 +6170,34 @@ window.NOYU = [
   "coordSource": "https://www.openstreetmap.org/?mlat=35.861882&mlon=138.497851#map=17/35.861882/138.497851"
  },
  {
+  "id": 284,
+  "pref": "山梨県",
+  "name": "杉木立の湯",
+  "city": "南部町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2012年2月",
+  "articleUrl": "http://www.gunjion1000.com/?p=2613",
+  "status": "",
+  "statusNote": "約30℃の掛け流し野湯(2012年以降最新情報未確認)",
+  "statusUrl": "http://www.gunjion1000.com/?p=2613",
+  "season": "ぬる湯",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "マムシ・ヒル・ぬる湯",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www.gunjion1000.com/?p=2613",
+    "site": "温泉ブログ",
+    "title": "杉木立の湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
   "id": 21,
   "pref": "長野県",
   "name": "切明温泉 河原の湯",
@@ -5412,19 +6326,19 @@ window.NOYU = [
   "name": "奥日影の湯",
   "city": "高山村",
   "kind": "野湯",
-  "precision": "未確認",
+  "precision": "目安",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2023年9月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/okuhikage",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
-  "caution": "",
-  "note": "",
+  "statusNote": "万座峠付近",
+  "statusUrl": "https://www.ynosis.jp/facilities/6063?from=%2Ffacilities%3Ftags%3Dnoyu",
+  "season": "冬季閉鎖・積雪リスク",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "高標高・藻が多い",
+  "note": "Ynosis掲載の目安座標",
   "links": [
    {
     "url": "https://tori-kara.hatenablog.com/entry/okuhikage",
@@ -5437,8 +6351,17 @@ window.NOYU = [
     "site": "やっぱり野湯が好き",
     "title": "地方別の野湯紹介ページ",
     "tag": ""
+   },
+   {
+    "url": "https://www.ynosis.jp/facilities/6063?from=%2Ffacilities%3Ftags%3Dnoyu",
+    "site": "Ynosis",
+    "title": "奥日影の湯の泉質・成分",
+    "tag": ""
    }
-  ]
+  ],
+  "lat": 36.6598,
+  "lon": 138.4862,
+  "coordSource": "https://www.ynosis.jp/facilities/6063?from=%2Ffacilities%3Ftags%3Dnoyu"
  },
  {
   "id": 25,
@@ -5628,27 +6551,36 @@ window.NOYU = [
   "name": "石尊山 濁川源泉",
   "city": "御代田町",
   "kind": "野湯",
-  "precision": "未確認",
-  "lastVisit": "",
-  "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "precision": "地点",
+  "lastVisit": "2021年夏",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/goldwaterfall",
+  "article": "2021年11月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/goldwaterfall",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
+  "statusNote": "落差9mの赤滝(血の滝)。冷鉱泉12.6℃前後",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/goldwaterfall",
+  "season": "冬季凍結・低温で入浴困難",
   "checked": "2026-12-26",
   "searched": "関連する記事あり",
-  "caution": "冷たい。浅間山の噴火警戒レベルを確認する",
-  "note": "",
+  "caution": "冷たい。浅間山の噴火警戒レベルを確認する。冷泉(約12.6℃)・登山道外立入禁止・浅間山噴火警戒レベル注意",
+  "note": "Wikipedia 濁川(血の滝/赤滝)の座標",
   "links": [
    {
     "url": "https://tori-kara.hatenablog.com/entry/goldwaterfall",
     "site": "tori-kara",
     "title": "【長野・浅間山】黄金色の温泉が滝となって落ちる幻想野湯【石尊山／濁川源泉】 - 前人未到温泉",
     "tag": "出典"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%BF%81%E5%B7%9D_(%E9%95%B7%E9%87%8E%E7%9C%8C)",
+    "site": "Wikipedia",
+    "title": "濁川 (長野県)",
+    "tag": ""
    }
-  ]
+  ],
+  "lat": 36.375611,
+  "lon": 138.533333,
+  "coordSource": "https://ja.wikipedia.org/wiki/%E6%BF%81%E5%B7%9D_(%E9%95%B7%E9%87%8E%E7%9C%8C)"
  },
  {
   "id": 37,
@@ -5659,14 +6591,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2024年8月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/_autumn_spring",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
+  "statusNote": "冷泉(10℃未満の箇所あり)。先の猿橋は通行不可",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/_autumn_spring",
+  "season": "寒冷・積雪で困難",
   "checked": "2026-12-26",
-  "searched": "",
+  "searched": "関連する記事あり",
   "caution": "冷たい",
   "note": "",
   "links": [
@@ -5674,6 +6606,40 @@ window.NOYU = [
     "url": "https://tori-kara.hatenablog.com/entry/_autumn_spring",
     "site": "tori-kara",
     "title": "紅葉峡谷の絶景野湯【猿橋峡温泉】 - 前人未到温泉",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "pref": "長野県",
+  "name": "塩生乙温泉",
+  "city": "長野市",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2020年3月",
+  "articleUrl": "https://abdominalpore.hatenablog.com/entry/2020/03/17/172543",
+  "status": "",
+  "statusNote": "道路沿いのバスタブ温泉",
+  "statusUrl": "https://onsen.life.coocan.jp/?page_id=4626",
+  "season": "",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "交通量ある道路沿い・管理者不明",
+  "note": "",
+  "links": [
+   {
+    "url": "https://onsen.life.coocan.jp/?page_id=4626",
+    "site": "信州ノ温泉巡り",
+    "title": "野湯（塩生乙温泉）",
+    "tag": "出典"
+   },
+   {
+    "url": "https://abdominalpore.hatenablog.com/entry/2020/03/17/172543",
+    "site": "abdominalpore",
+    "title": "長野県長野市 塩生乙温泉 - 湯の中で屁を放ったようなブログ －とりとめのない無料温泉－",
     "tag": "出典"
    }
   ]
@@ -5709,6 +6675,34 @@ window.NOYU = [
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "平床大噴泉の湯の川",
     "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 283,
+  "pref": "長野県",
+  "name": "小谷温泉熱湯源泉",
+  "city": "小谷村",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "季節により湯温変動",
+  "statusUrl": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-c.html",
+  "season": "積雪期困難",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
+  "caution": "熱湯・増水・熊",
+  "note": "",
+  "links": [
+   {
+    "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-c.html",
+    "site": "やっぱり野湯が好き",
+    "title": "小谷温泉熱湯源泉",
+    "tag": "出典"
    }
   ]
  },
@@ -5835,14 +6829,14 @@ window.NOYU = [
   "precision": "非公開",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2026年6月",
+  "articleUrl": "https://poseidonttzr.hatenadiary.jp/entry/2026/06/23/095458",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "国道471号沿いフェンス内側。湯温約41℃・尻湯程度",
+  "statusUrl": "https://poseidonttzr.hatenadiary.jp/entry/2026/06/23/095458",
+  "season": "豪雪地帯のため冬季不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "フェンスの向こう側にあるとの記載。立ち入りの可否は不明",
   "note": "出典が場所を明かしていない",
   "links": [
@@ -5851,6 +6845,12 @@ window.NOYU = [
     "site": "めっちゃおもろい温泉ぷらす",
     "title": "監獄の野湯",
     "tag": "出典"
+   },
+   {
+    "url": "https://poseidonttzr.hatenadiary.jp/entry/2026/06/23/095458",
+    "site": "山神GGのブログ＋α",
+    "title": "監獄の湯",
+    "tag": ""
    }
   ]
  },
@@ -5887,6 +6887,43 @@ window.NOYU = [
     "tag": ""
    }
   ]
+ },
+ {
+  "id": 265,
+  "pref": "岐阜県",
+  "name": "栃尾温泉 荒神の湯",
+  "city": "高山市",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年1月",
+  "articleUrl": "https://ameblo.jp/okome-only-komeya/entry-12953252082.html",
+  "status": "",
+  "statusNote": "通年無休(8:00〜22:00、月水金は12:00〜)。無人・寸志(300円程度)",
+  "statusUrl": "https://okuhida.or.jp/p/hot-spring/%E8%8D%92%E7%A5%9E%E3%81%AE%E6%B9%AF/",
+  "season": "通年営業",
+  "checked": "2026-12-26",
+  "searched": "公式の情報を確認",
+  "caution": "洗い場なし・増水注意(蒲田川河原)",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://okuhida.or.jp/p/hot-spring/%E8%8D%92%E7%A5%9E%E3%81%AE%E6%B9%AF/",
+    "site": "奥飛騨温泉郷観光協会",
+    "title": "荒神の湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://ameblo.jp/okome-only-komeya/entry-12953252082.html",
+    "site": "米屋の親父の独り言",
+    "title": "岐阜 荒神の湯",
+    "tag": ""
+   }
+  ],
+  "lat": 36.246966,
+  "lon": 137.519197,
+  "coordSource": "https://www.navitime.co.jp/poi?spt=02301.2000104"
  },
  {
   "id": 166,
@@ -6026,6 +7063,62 @@ window.NOYU = [
   "lat": 34.803522,
   "lon": 139.064763,
   "coordSource": "https://hotspring-explorer.com/onsen/JrpO5FCdqOHsIIIsKEz5/"
+ },
+ {
+  "id": 285,
+  "pref": "静岡県",
+  "name": "赤沢無料露天風呂",
+  "city": "伊東市",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "2010年2月",
+  "lastVisitUrl": "https://www.jake.cc/2020/06/27/%E8%B5%A4%E6%B2%A2%E7%84%A1%E6%96%99%E9%9C%B2%E5%A4%A9%E9%A2%A8%E5%91%82-%EF%BC%88%E8%B5%A4%E6%B2%A2%E6%B8%A9%E6%B3%89%EF%BC%89-%E2%98%853-0/",
+  "article": "2020年6月",
+  "articleUrl": "https://www.jake.cc/2020/06/27/%E8%B5%A4%E6%B2%A2%E7%84%A1%E6%96%99%E9%9C%B2%E5%A4%A9%E9%A2%A8%E5%91%82-%EF%BC%88%E8%B5%A4%E6%B2%A2%E6%B8%A9%E6%B3%89%EF%BC%89-%E2%98%853-0/",
+  "status": "",
+  "statusNote": "無料・24時間・混浴。最新状況要確認",
+  "statusUrl": "https://www.jake.cc/2020/06/27/%E8%B5%A4%E6%B2%A2%E7%84%A1%E6%96%99%E9%9C%B2%E5%A4%A9%E9%A2%A8%E5%91%82-%EF%BC%88%E8%B5%A4%E6%B2%A2%E6%B8%A9%E6%B3%89%EF%BC%89-%E2%98%853-0/",
+  "season": "冬季低温",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "ぬる湯(約37℃)・混浴・海風",
+  "note": "",
+  "links": [
+   {
+    "url": "https://www.jake.cc/2020/06/27/%E8%B5%A4%E6%B2%A2%E7%84%A1%E6%96%99%E9%9C%B2%E5%A4%A9%E9%A2%A8%E5%91%82-%EF%BC%88%E8%B5%A4%E6%B2%A2%E6%B8%A9%E6%B3%89%EF%BC%89-%E2%98%853-0/",
+    "site": "温泉備忘録",
+    "title": "赤沢無料露天風呂（赤沢温泉）",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 286,
+  "pref": "静岡県",
+  "name": "白田硫黄鉱山の湯",
+  "city": "東伊豆町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "2021年3月",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/furoya",
+  "article": "2021年4月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/furoya",
+  "status": "",
+  "statusNote": "坑道跡の冷たい硫黄泉。スコップで湯船を作って入浴",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/furoya",
+  "season": "冷泉のため冬季極寒",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "冷泉・硫化水素・道路沿い丸見え・崩落注意",
+  "note": "",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/furoya",
+    "site": "前人未到温泉",
+    "title": "【伊豆半島】源泉と海水が混ざる浜辺野湯＆鉱山跡から流れ出る硫黄泉",
+    "tag": "出典"
+   }
+  ]
  },
  {
   "id": 167,
@@ -6193,14 +7286,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2024年11月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2024/11/28/075157",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "途中橋に崩壊箇所あり。約30℃の尻湯程度",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2024/11/28/075157",
+  "season": "低温・凍結・増水時渡渉不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "川を歩いて渡る。ロープで下りる。ヒルに注意",
   "note": "江戸時代の湯治場跡。約30℃",
   "links": [
@@ -6232,6 +7325,12 @@ window.NOYU = [
     "url": "http://www7a.biglobe.ne.jp/~chotto/onsen/hitou/noyu-w.html",
     "site": "やっぱり野湯が好き",
     "title": "地方別の野湯紹介ページ",
+    "tag": ""
+   },
+   {
+    "url": "https://www.omoroionnsenn.com/entry/2024/11/28/075157",
+    "site": "めっちゃおもろい温泉ぷらす",
+    "title": "五色湯跡(2024)",
     "tag": ""
    }
   ]
@@ -6279,6 +7378,62 @@ window.NOYU = [
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "三之公川 野湯",
     "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 287,
+  "pref": "奈良県",
+  "name": "川上村 湯の花たっぷりの野湯",
+  "city": "川上村",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2020年12月",
+  "articleUrl": "https://abdominalpore.hatenablog.com/entry/2020/12/03/141753",
+  "status": "",
+  "statusNote": "沢登り先の冷鉱泉(たまご臭・湯の花あり)",
+  "statusUrl": "https://abdominalpore.hatenablog.com/entry/2020/12/03/141753",
+  "season": "増水時不可・沢登り装備必須",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "冷泉・片道70分の沢登り・増水滑落注意",
+  "note": "出典が場所を非公開",
+  "links": [
+   {
+    "url": "https://abdominalpore.hatenablog.com/entry/2020/12/03/141753",
+    "site": "湯の中で屁を放ったようなブログ",
+    "title": "奈良県川上村 湯の花たっぷりの野湯 その１",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 288,
+  "pref": "奈良県",
+  "name": "十津川村某所 河原の自掘り野湯",
+  "city": "十津川村",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "2016年10月",
+  "lastVisitUrl": "https://ameblo.jp/yoshinoyan-0904/entry-12235267569.html",
+  "article": "2017年1月",
+  "articleUrl": "https://ameblo.jp/yoshinoyan-0904/entry-12235267569.html",
+  "status": "",
+  "statusNote": "砂地を掘ると高温源泉が湧出",
+  "statusUrl": "https://ameblo.jp/yoshinoyan-0904/entry-12235267569.html",
+  "season": "増水時不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "熱湯・増水・自掘り必要",
+  "note": "出典が場所を非公開",
+  "links": [
+   {
+    "url": "https://ameblo.jp/yoshinoyan-0904/entry-12235267569.html",
+    "site": "いろいろアウトな日々",
+    "title": "河原の自掘り野湯@奈良県吉野郡十津川村某所",
+    "tag": "出典"
    }
   ]
  },
@@ -6413,6 +7568,136 @@ window.NOYU = [
   "lat": 33.812625,
   "lon": 135.774975,
   "coordSource": "https://tan-ken.com/ja/onsen/3adf503f-a9a0-4731-babe-1a4feccf9dcb"
+ },
+ {
+  "id": 255,
+  "pref": "和歌山県",
+  "name": "ラクダの湯",
+  "city": "那智勝浦町",
+  "kind": "閉鎖・消滅",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "",
+  "statusUrl": "",
+  "season": "",
+  "checked": "",
+  "searched": "",
+  "caution": "",
+  "note": "2012年閉鎖確認",
+  "links": [
+   {
+    "url": "https://go2senkyo.com/seijika/185362/posts/1201391",
+    "site": "長田たくやブログ",
+    "title": "ラクダの湯(2012年閉鎖)",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/10wmB3Enrc26RvmOBTn0/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "ラクダの湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 256,
+  "pref": "和歌山県",
+  "name": "岩鼻温泉 ステンレス流し台の湯",
+  "city": "那智勝浦町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "2024年5月",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/iso",
+  "article": "2024年9月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/iso",
+  "status": "",
+  "statusNote": "地元住民の汲み湯・洗い場としても利用",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/iso",
+  "season": "",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "県道沿いで丸見え・地元利用優先(汲み湯・洗い場)",
+  "note": "",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/iso",
+    "site": "前人未到温泉",
+    "title": "【南紀勝浦】磯溜まりなのに温泉!?ウニ＆小魚と混浴する野湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/q9fzzEXdkjrnGj9fo7P4/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "岩鼻温泉 ステンレス流し台の湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 289,
+  "pref": "和歌山県",
+  "name": "南紀勝浦温泉 礒溜まりの湯",
+  "city": "那智勝浦町",
+  "kind": "野湯",
+  "precision": "未確認",
+  "lastVisit": "2025年春",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+  "article": "2025年7月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+  "status": "",
+  "statusNote": "海岸の磯に湧く野湯(2箇所)。2025年春再訪記録あり",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+  "season": "干潮時のみ",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "干潮時限定・ウニや岩で怪我注意・満潮時水没",
+  "note": "",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/iso",
+    "site": "前人未到温泉",
+    "title": "【南紀勝浦】磯溜まりなのに温泉!?ウニ＆小魚と混浴する野湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+    "site": "前人未到温泉",
+    "title": "垂直パイプから湧き出る謎の海辺野湯 in和歌山",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 290,
+  "pref": "和歌山県",
+  "name": "南紀勝浦・湯川駅付近の海辺野湯（垂直パイプの湯）",
+  "city": "那智勝浦町",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "2025年春",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+  "article": "2025年7月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+  "status": "",
+  "statusNote": "岩場のパイプから約30℃の湯が流出",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+  "season": "潮位・天候に注意",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "源泉周りにミツバチ多数・湯船なし",
+  "note": "出典が場所を非公開",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/pipe_spring",
+    "site": "前人未到温泉",
+    "title": "垂直パイプから湧き出る謎の海辺野湯 in和歌山",
+    "tag": "出典"
+   }
+  ]
  },
  {
   "id": 212,
@@ -6581,6 +7866,40 @@ window.NOYU = [
   "coordSource": "https://yuru-to.net/detail.php?oid=31075"
  },
  {
+  "id": 258,
+  "pref": "岡山県",
+  "name": "禾津温泉",
+  "city": "真庭市",
+  "kind": "閉鎖・消滅",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "",
+  "statusUrl": "",
+  "season": "",
+  "checked": "",
+  "searched": "",
+  "caution": "",
+  "note": "閉館確認(ゆる～と閉館リスト)",
+  "links": [
+   {
+    "url": "https://yuru-to.net/open_close.php?closed=1&kid=33",
+    "site": "ゆる～と",
+    "title": "岡山県閉館リスト(禾津温泉)",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/cXHOVeAO9E3W4gT2GcQW/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "禾津温泉",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
   "id": 213,
   "pref": "高知県",
   "name": "須賀留の湯治場",
@@ -6702,6 +8021,108 @@ window.NOYU = [
     "url": "https://hotspring-explorer.com/onsen/375ZdnLwqZlRiJYuFL2Z/",
     "site": "ヒトウノユ(秘湯・野湯一覧)",
     "title": "六反乃湯",
+    "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 266,
+  "pref": "熊本県",
+  "name": "杖立温泉 元湯",
+  "city": "小国町",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "https://tsuetate-onsen.com/Facilities/937",
+  "status": "休業中との情報",
+  "statusNote": "観光協会掲載ありだがYnosis等で休業表記あり、訪問前要確認",
+  "statusUrl": "https://www.ynosis.jp/facilities/3602",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "遊歩道に面し丸見え・混浴",
+  "note": "Ynosis座標",
+  "links": [
+   {
+    "url": "https://tsuetate-onsen.com/Facilities/937",
+    "site": "杖立温泉観光協会",
+    "title": "元湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.ynosis.jp/facilities/3602",
+    "site": "Ynosis",
+    "title": "杖立温泉元湯",
+    "tag": ""
+   }
+  ],
+  "lat": 33.1847,
+  "lon": 131.0317,
+  "coordSource": "https://www.ynosis.jp/facilities/3602"
+ },
+ {
+  "id": 267,
+  "pref": "熊本県",
+  "name": "満願寺温泉共同浴場",
+  "city": "南小国町",
+  "kind": "準野湯",
+  "precision": "目安",
+  "lastVisit": "2024年5月",
+  "lastVisitUrl": "https://www.jake.cc/2024/08/21/%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%85%B1%E5%90%8C%E6%B5%B4%E5%A0%B4-%EF%BC%88%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%EF%BC%89/",
+  "article": "2024年8月",
+  "articleUrl": "https://www.jake.cc/2024/08/21/%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%85%B1%E5%90%8C%E6%B5%B4%E5%A0%B4-%EF%BC%88%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%EF%BC%89/",
+  "status": "",
+  "statusNote": "男女別内湯・無人・200円(7:00〜21:00)",
+  "statusUrl": "https://www.jake.cc/2024/08/21/%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%85%B1%E5%90%8C%E6%B5%B4%E5%A0%B4-%EF%BC%88%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%EF%BC%89/",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "無人(小銭必要)",
+  "note": "NAVITIME満願寺温泉の目安座標",
+  "links": [
+   {
+    "url": "https://www.jake.cc/2024/08/21/%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%85%B1%E5%90%8C%E6%B5%B4%E5%A0%B4-%EF%BC%88%E6%BA%80%E9%A1%98%E5%AF%BA%E6%B8%A9%E6%B3%89%EF%BC%89/",
+    "site": "温泉備忘録",
+    "title": "満願寺温泉共同浴場",
+    "tag": "出典"
+   }
+  ],
+  "lat": 33.075596,
+  "lon": 131.095645,
+  "coordSource": "https://www.navitime.co.jp/poi?spot=02304-on00696"
+ },
+ {
+  "id": 291,
+  "pref": "熊本県",
+  "name": "奴留湯温泉 共同浴場",
+  "city": "小国町",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "2026年7月",
+  "lastVisitUrl": "https://higojournal.com/archives/nuruyuonsen.html",
+  "article": "2026年7月",
+  "articleUrl": "https://higojournal.com/archives/nuruyuonsen.html",
+  "status": "",
+  "statusNote": "無人営業・200円(8:00/9:00〜21:00)。大量掛け流し",
+  "statusUrl": "https://higojournal.com/archives/nuruyuonsen.html",
+  "season": "通年(冬はぬるめ)",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "無人(小銭必須)・ぬる湯(約37〜38℃)",
+  "note": "",
+  "links": [
+   {
+    "url": "https://higojournal.com/archives/nuruyuonsen.html",
+    "site": "肥後ジャーナル",
+    "title": "200円で猛暑疲れを癒してくれる「奴留湯温泉」",
+    "tag": "出典"
+   },
+   {
+    "url": "https://kumamoto.guide/spots/detail/20474",
+    "site": "熊本県公式観光サイト",
+    "title": "奴留湯温泉共同浴場",
     "tag": ""
    }
   ]
@@ -7046,6 +8467,266 @@ window.NOYU = [
   "lat": 33.066778,
   "lon": 131.373722,
   "coordSource": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B9%AF%E6%B8%A9%E6%B3%89"
+ },
+ {
+  "id": 268,
+  "pref": "大分県",
+  "name": "下ん湯（由布院）",
+  "city": "由布市",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2017年5月",
+  "articleUrl": "https://www.tabirai.net/sightseeing/column/0006581.aspx",
+  "status": "",
+  "statusNote": "無人混浴共同浴場・200円(10:00〜22:00)",
+  "statusUrl": "https://www.tabirai.net/sightseeing/column/0006581.aspx",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "混浴・脱衣所共用・湖畔から見えやすい・熱湯",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://www.tabirai.net/sightseeing/column/0006581.aspx",
+    "site": "たびらい",
+    "title": "下ん湯（したんゆ）／湯布院",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=02022-1068418",
+    "site": "NAVITIME",
+    "title": "下ん湯",
+    "tag": ""
+   }
+  ],
+  "lat": 33.267125,
+  "lon": 131.36889,
+  "coordSource": "https://www.navitime.co.jp/poi?spot=02022-1068418"
+ },
+ {
+  "id": 269,
+  "pref": "大分県",
+  "name": "ゆのつぼ温泉",
+  "city": "由布市",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年12月",
+  "articleUrl": "https://tsplus.asahi.co.jp/spot/t9764",
+  "status": "",
+  "statusNote": "無人共同浴場・200円(10:00〜22:00)",
+  "statusUrl": "https://tsplus.asahi.co.jp/spot/t9764",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "無人(小銭必要)",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://tsplus.asahi.co.jp/spot/t9764",
+    "site": "旅サラダPLUS",
+    "title": "ゆのつぼ温泉",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=02301-t9764",
+    "site": "NAVITIME",
+    "title": "ゆのつぼ温泉",
+    "tag": ""
+   }
+  ],
+  "lat": 33.266081,
+  "lon": 131.363146,
+  "coordSource": "https://www.navitime.co.jp/poi?spot=02301-t9764"
+ },
+ {
+  "id": 270,
+  "pref": "大分県",
+  "name": "長生湯（長湯温泉）",
+  "city": "竹田市",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "2026年9月",
+  "articleUrl": "https://taketa.guide/spots/detail/79eadff4-f077-42d5-b1fd-59e9f8c55231",
+  "status": "",
+  "statusNote": "無人・300円(6:00〜22:00、第4水曜定休)",
+  "statusUrl": "https://taketa.guide/spots/detail/79eadff4-f077-42d5-b1fd-59e9f8c55231",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "公式の情報を確認",
+  "caution": "無人(300円ちょうど必要)",
+  "note": "Ynosis座標",
+  "links": [
+   {
+    "url": "https://taketa.guide/spots/detail/79eadff4-f077-42d5-b1fd-59e9f8c55231",
+    "site": "たけ旅",
+    "title": "長生湯（ちょうせいとう）",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.ynosis.jp/facilities/3229?from=%2Ffacilities%3Fspring_type%3Dbicarbonate",
+    "site": "Ynosis",
+    "title": "町営温泉 長生湯",
+    "tag": ""
+   }
+  ],
+  "lat": 33.0692,
+  "lon": 131.3831,
+  "coordSource": "https://www.ynosis.jp/facilities/3229?from=%2Ffacilities%3Fspring_type%3Dbicarbonate"
+ },
+ {
+  "id": 271,
+  "pref": "大分県",
+  "name": "渋の湯（鉄輪）",
+  "city": "別府市",
+  "kind": "準野湯",
+  "precision": "地点",
+  "lastVisit": "2026年7月",
+  "lastVisitUrl": "https://note.com/mamemina/n/nf345203399ee",
+  "article": "2026年7月",
+  "articleUrl": "https://note.com/mamemina/n/nf345203399ee",
+  "status": "",
+  "statusNote": "無人共同浴場・100〜200円(6:30〜21:00)",
+  "statusUrl": "https://note.com/mamemina/n/nf345203399ee",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "熱湯注意・無人(小銭必要)",
+  "note": "NAVITIME座標",
+  "links": [
+   {
+    "url": "https://note.com/mamemina/n/nf345203399ee",
+    "site": "note",
+    "title": "2026.7別府旅行3〜鉄輪、すじ湯など",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=02301-t9730",
+    "site": "NAVITIME",
+    "title": "渋の湯",
+    "tag": ""
+   }
+  ],
+  "lat": 33.315964,
+  "lon": 131.477456,
+  "coordSource": "https://www.navitime.co.jp/poi?spot=02301-t9730"
+ },
+ {
+  "id": 292,
+  "pref": "大分県",
+  "name": "入江温泉",
+  "city": "別府市",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "2026年11月",
+  "lastVisitUrl": "https://ameblo.jp/shurin105/entry-12984406799.html",
+  "article": "2026年11月",
+  "articleUrl": "https://ameblo.jp/shurin105/entry-12984406799.html",
+  "status": "",
+  "statusNote": "無人共同浴場・200円(7:00〜22:00)",
+  "statusUrl": "https://ameblo.jp/shurin105/entry-12984406799.html",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "無人(小銭必須)",
+  "note": "",
+  "links": [
+   {
+    "url": "https://ameblo.jp/shurin105/entry-12984406799.html",
+    "site": "秀鈴温泉",
+    "title": "別府の湯巡り始め（入江温泉・亀川筋湯温泉）",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 293,
+  "pref": "大分県",
+  "name": "亀川筋湯温泉",
+  "city": "別府市",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "2026年11月",
+  "lastVisitUrl": "https://ameblo.jp/shurin105/entry-12984406799.html",
+  "article": "2026年11月",
+  "articleUrl": "https://ameblo.jp/shurin105/entry-12984406799.html",
+  "status": "",
+  "statusNote": "無人共同浴場・寸志",
+  "statusUrl": "https://ameblo.jp/shurin105/entry-12984406799.html",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "無人(寸志持参)・地元利用優先",
+  "note": "",
+  "links": [
+   {
+    "url": "https://ameblo.jp/shurin105/entry-12984406799.html",
+    "site": "秀鈴温泉",
+    "title": "別府の湯巡り始め（入江温泉・亀川筋湯温泉）",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 294,
+  "pref": "大分県",
+  "name": "すじ湯温泉（鉄輪）",
+  "city": "別府市",
+  "kind": "準野湯",
+  "precision": "未確認",
+  "lastVisit": "2026年7月",
+  "lastVisitUrl": "https://note.com/mamemina/n/nf345203399ee",
+  "article": "2026年7月",
+  "articleUrl": "https://note.com/mamemina/n/nf345203399ee",
+  "status": "",
+  "statusNote": "100円(2026年7月時点)。6:30〜",
+  "statusUrl": "https://note.com/mamemina/n/nf345203399ee",
+  "season": "通年",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "石鹸使用禁止・熱め",
+  "note": "",
+  "links": [
+   {
+    "url": "https://note.com/mamemina/n/nf345203399ee",
+    "site": "note",
+    "title": "2026.7別府旅行3〜鉄輪、すじ湯など",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 295,
+  "pref": "大分県",
+  "name": "鶴寿泉（明礬温泉）",
+  "city": "別府市",
+  "kind": "閉鎖・消滅",
+  "precision": "非公開",
+  "lastVisit": "",
+  "lastVisitUrl": "",
+  "article": "",
+  "articleUrl": "",
+  "status": "",
+  "statusNote": "",
+  "statusUrl": "",
+  "season": "",
+  "checked": "",
+  "searched": "",
+  "caution": "",
+  "note": "元無料市営共同浴場。湯量低下により2020年3月16日から長期休館中(再開未定)",
+  "links": [
+   {
+    "url": "https://www.city.beppu.oita.jp/sisetu/shieionsen/detail14.html",
+    "site": "別府市公式",
+    "title": "鶴寿泉",
+    "tag": "出典"
+   }
+  ]
  },
  {
   "id": 214,
@@ -7484,14 +9165,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "2007年ごろ",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2011年10月",
+  "articleUrl": "https://www.kagoshimaonsen.jp/?s=1406&pg=onsen&id=1105",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "稲村岳南麓の海岸。鉄・炭酸で海水が赤褐色",
+  "statusUrl": "https://www.kagoshimaonsen.jp/?s=1406&pg=onsen&id=1105",
+  "season": "海況次第",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "",
   "note": "",
   "links": [
@@ -7555,14 +9236,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "2007年ごろ",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2008年8月",
+  "articleUrl": "https://allabout.co.jp/gm/gc/80569/3/",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
+  "statusNote": "海岸線の岩場、波が洗う",
+  "statusUrl": "https://allabout.co.jp/gm/gc/80569/3/",
   "season": "",
-  "checked": "",
-  "searched": "",
+  "checked": "2026-12-26",
+  "searched": "新しい告知は見つからず",
   "caution": "到達は探検の範囲との記載",
   "note": "",
   "links": [
@@ -7644,14 +9325,14 @@ window.NOYU = [
   "precision": "未確認",
   "lastVisit": "",
   "lastVisitUrl": "",
-  "article": "",
-  "articleUrl": "",
+  "article": "2024年6月",
+  "articleUrl": "https://www.omoroionnsenn.com/entry/2024/06/02/053637",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
-  "season": "",
-  "checked": "",
-  "searched": "",
+  "statusNote": "干潮時限定。底から50℃超の足元湧出",
+  "statusUrl": "https://www.omoroionnsenn.com/entry/2024/06/02/053637",
+  "season": "干潮時限定",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
   "caution": "干潮時のみ",
   "note": "",
   "links": [
@@ -8300,19 +9981,19 @@ window.NOYU = [
   "name": "温泉リムストーンの湯",
   "city": "霧島市",
   "kind": "野湯",
-  "precision": "未確認",
+  "precision": "非公開",
   "lastVisit": "",
   "lastVisitUrl": "",
   "article": "2022年7月",
   "articleUrl": "https://abdominalpore.hatenablog.com/entry/2022/07/16/064937",
   "status": "",
-  "statusNote": "",
-  "statusUrl": "",
+  "statusNote": "出典が「某野湯」として場所を秘匿",
+  "statusUrl": "https://abdominalpore.hatenablog.com/entry/2022/07/23/061046",
   "season": "",
   "checked": "2026-12-26",
-  "searched": "",
-  "caution": "底にヘドロがたまる",
-  "note": "",
+  "searched": "関連する記事あり",
+  "caution": "底にヘドロがたまる。高温湧出箇所あり",
+  "note": "出典が「某野湯」として場所を秘匿",
   "links": [
    {
     "url": "https://abdominalpore.hatenablog.com/entry/2022/07/16/064937",
@@ -8429,5 +10110,144 @@ window.NOYU = [
   "lat": 31.555052,
   "lon": 130.667491,
   "coordSource": "https://hotspring-explorer.com/onsen/RCJlQdNNfzB4wh7PnjuO/"
+ },
+ {
+  "id": 259,
+  "pref": "鹿児島県",
+  "name": "白テントの湯",
+  "city": "霧島市",
+  "kind": "準野湯",
+  "precision": "非公開",
+  "lastVisit": "2026年8月",
+  "lastVisitUrl": "https://www.ynosis.jp/notes/wildonsen-007",
+  "article": "2026年11月",
+  "articleUrl": "https://www.ynosis.jp/notes/wildonsen-007",
+  "status": "",
+  "statusNote": "地元の方と共用。湯温34〜35℃の炭酸泉",
+  "statusUrl": "https://www.ynosis.jp/notes/wildonsen-007",
+  "season": "冬場は湯上がりが寒い",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "地元の方の利用を優先、静穏利用",
+  "note": "出典が地元配慮のため場所を非公開",
+  "links": [
+   {
+    "url": "https://ameblo.jp/machiko4757/entry-12872889379.html",
+    "site": "一人歩きのブログ",
+    "title": "白テントの湯",
+    "tag": "出典"
+   },
+   {
+    "url": "https://www.ynosis.jp/notes/wildonsen-007",
+    "site": "Ynosis",
+    "title": "白テントの湯 実況ログ",
+    "tag": "出典"
+   },
+   {
+    "url": "https://hotspring-explorer.com/onsen/6KGgTejVESyDOPmieYKl/",
+    "site": "ヒトウノユ(秘湯・野湯一覧)",
+    "title": "白テントの湯(ウニウニの湯)",
+    "tag": "出典"
+   },
+   {
+    "url": "https://abdominalpore.hatenablog.com/entry/2021/10/01/203056",
+    "site": "abdominalpore",
+    "title": "鹿児島県霧島市 川沿いの極上テントの湯",
+    "tag": ""
+   }
+  ]
+ },
+ {
+  "id": 296,
+  "pref": "鹿児島県",
+  "name": "通し川の湯",
+  "city": "霧島市",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "2022年2月",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/hitonchi",
+  "article": "2022年3月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/hitonchi",
+  "status": "立入規制の情報",
+  "statusNote": "企業管理地かつ国立公園内のため無断立入不可(要事前許可)",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/hitonchi",
+  "season": "許可制",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "私有地(要事前許可)・熱泥ボッケ(86℃)・硫化水素ガス危険",
+  "note": "私有地・出典が場所を非公開",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/hitonchi",
+    "site": "前人未到温泉",
+    "title": "【聖地・霧島】通し川の湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 297,
+  "pref": "鹿児島県",
+  "name": "人ん家の庭の野湯",
+  "city": "非公開",
+  "kind": "野湯",
+  "precision": "非公開",
+  "lastVisit": "2022年2月",
+  "lastVisitUrl": "https://tori-kara.hatenablog.com/entry/hitonchi",
+  "article": "2022年3月",
+  "articleUrl": "https://tori-kara.hatenablog.com/entry/hitonchi",
+  "status": "立入禁止",
+  "statusNote": "個人宅の私有地のため一般立入不可",
+  "statusUrl": "https://tori-kara.hatenablog.com/entry/hitonchi",
+  "season": "一般立入不可",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "個人宅私有地(一般立入不可)",
+  "note": "私有地・出典が場所を非公開",
+  "links": [
+   {
+    "url": "https://tori-kara.hatenablog.com/entry/hitonchi",
+    "site": "前人未到温泉",
+    "title": "【聖地・霧島】人ん家の野湯",
+    "tag": "出典"
+   }
+  ]
+ },
+ {
+  "id": 261,
+  "pref": "沖縄県",
+  "name": "塩川（塩川源泉）",
+  "city": "本部町",
+  "kind": "野湯",
+  "precision": "目安",
+  "lastVisit": "2019年5月",
+  "lastVisitUrl": "https://uetakemiyuki-onsen.com/blog/329.html",
+  "article": "2019年5月",
+  "articleUrl": "https://uetakemiyuki-onsen.com/blog/329.html",
+  "status": "",
+  "statusNote": "国指定天然記念物・無料24時間。冷泉(約25℃前後)",
+  "statusUrl": "https://uetakemiyuki-onsen.com/blog/329.html",
+  "season": "温暖期推奨(冷泉)",
+  "checked": "2026-12-26",
+  "searched": "関連する記事あり",
+  "caution": "冷泉・国指定天然記念物(保全配慮必須)",
+  "note": "NAVITIME塩川バス停の目安座標",
+  "links": [
+   {
+    "url": "https://uetakemiyuki-onsen.com/blog/329.html",
+    "site": "植竹深雪ブログ",
+    "title": "「国指定天然記念物の温泉」塩川",
+    "tag": "出典"
+   },
+   {
+    "url": "https://yuru-to.net/detail.php?oid=12555",
+    "site": "ゆる～と",
+    "title": "国指定天然記念物 塩川",
+    "tag": ""
+   }
+  ],
+  "lat": 26.616449,
+  "lon": 127.894027,
+  "coordSource": "https://www.navitime.co.jp/poi?node=00282259"
  }
 ];
